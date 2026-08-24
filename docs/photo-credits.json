@@ -1,0 +1,120 @@
+{
+  "hero": {
+    "title": "Los Pioneros Vineyard 2",
+    "creator": "PP2025",
+    "license": "cc0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=161473608",
+    "query": "vineyard andes mountains",
+    "size": "2400x1350"
+  },
+  "full-day-wine": {
+    "title": "A close-up shot of a wine grape cluster undergoing veraison on the vine. The bunch features a mix of green, translucent yellow, and ripening purple grapes hanging amidst broad green leaves, with a softly blurred background showing a long vineyard row fading toward distant hills under warm, golden-hour sunlight.",
+    "creator": "Sakin Shrestha",
+    "license": "cc0",
+    "source": "https://wordpress.org/photos/photo/8806a18727/",
+    "query": "vineyard rows",
+    "size": "1600x1200"
+  },
+  "half-day-wine": {
+    "title": "File:Javier shows part of the grape harvest in his Lysekil vineyard 1 - cropped.jpg",
+    "creator": "W.carter",
+    "license": "cc0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=72903508",
+    "query": "vineyard harvest grapes",
+    "size": "1600x1027"
+  },
+  "aconcagua": {
+    "title": "Aconcagua. (Unsplash)",
+    "creator": "Nicolas Prieto nicolasp",
+    "license": "cc0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=61894764",
+    "query": "aconcagua",
+    "size": "1600x1090"
+  },
+  "uco-valley": {
+    "title": "Aerial view of a vineyard with neatly aligned rows of grapevines, bordered by trees. To the right is an irrigation canal with clear blue water.",
+    "creator": "Rafel Jesús",
+    "license": "cc0",
+    "source": "https://wordpress.org/photos/photo/9366222103/",
+    "query": "grapevines mountains",
+    "size": "1600x1200"
+  },
+  "potrerillos": {
+    "title": "Lago Potrerillos",
+    "creator": "Marcos",
+    "license": "cc0",
+    "source": "https://commons.wikimedia.org/w/index.php?curid=71443173",
+    "query": "potrerillos mendoza",
+    "size": "1500x1000"
+  },
+  "transfer": {
+    "title": "Scenic Road with Andes Mountains in Santiago, Chile",
+    "creator": "DAVE GARCIA",
+    "license": "pexels",
+    "source": "https://www.pexels.com/photo/scenic-road-with-andes-mountains-in-santiago-chile-34004183/",
+    "query": "andes road vineyard",
+    "size": "1600x1067",
+    "note": "Reemplaza la foto anterior, que era una ruta del Himalaya (destino equivocado, no Mendoza/Andes)."
+  },
+  "las-lenas": {
+    "title": "Snow-capped Andes Mountains Under Cloudy Sky",
+    "creator": "Marek Piwnicki",
+    "license": "pexels",
+    "source": "https://www.pexels.com/photo/snow-capped-andes-mountains-under-cloudy-sky-31346452/",
+    "query": "andes mountains snow argentina",
+    "size": "1600x1008"
+  },
+  "bespoke": {
+    "title": "Drink Beverage",
+    "creator": "Alice Donovan Rouse",
+    "license": "cc0",
+    "source": "https://stocksnap.io/photo/drink-beverage-F367SFVXKM",
+    "query": "fine dining restaurant wine",
+    "size": "960x641"
+  },
+  "partner-jean-bousquet": {
+    "title": "Farmland Near Snowcapped Mountain",
+    "creator": "Tomas Anunziata",
+    "license": "pexels",
+    "source": "https://www.pexels.com/photo/3876464/",
+    "query": "vineyard andes mendoza",
+    "size": "1600x2397",
+    "note": "Evocativa de Valle de Uco/Tupungato — no es una foto de la bodega Jean Bousquet en sí."
+  },
+  "partner-penedo-borges": {
+    "title": "Vast Vineyard Landscape in Tunuyán, Mendoza",
+    "creator": "Mariana La Regina",
+    "license": "pexels",
+    "source": "https://www.pexels.com/photo/31025244/",
+    "query": "vineyard tunuyan mendoza andes",
+    "size": "1600x2398",
+    "note": "Evocativa de Luján de Cuyo/Valle de Uco — no es una foto de la bodega Penedo Borges en sí."
+  },
+  "partner-lamadrid": {
+    "title": "Historic Wine Barrels in San Juan Winery",
+    "creator": "Ivanna Di Lorenzo",
+    "license": "pexels",
+    "source": "https://www.pexels.com/photo/34554119/",
+    "query": "historic wine cellar barrels",
+    "size": "1600x1067",
+    "note": "Sala de toneles evocativa de una bodega histórica — no es una foto de Lamadrid Estate Wines en sí."
+  },
+  "partner-altavista": {
+    "title": "Wonderful countryside with green tree and rural road",
+    "creator": "Tomas Anunziata",
+    "license": "pexels",
+    "source": "https://www.pexels.com/photo/411992/",
+    "query": "vineyard estate building mendoza",
+    "size": "1600x1067",
+    "note": "Evocativa de un viñedo con edificio en Mendoza — no es una foto de Altavista en sí."
+  },
+  "partner-olibo": {
+    "title": "Trees in a Field",
+    "creator": "Francesco Ungaro",
+    "license": "cc0",
+    "source": "https://www.pexels.com/photo/13786211/",
+    "query": "olive grove",
+    "size": "1600x1067",
+    "note": "Olivar evocativo — no es una foto de la producción de Olibó en sí."
+  }
+}

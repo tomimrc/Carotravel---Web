@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "home": {
+      "title": "Caro Travel — Viagens privadas sob medida em Mendoza",
+      "description": "Motorista-guia privativo e a viagem inteira planejada: vinícolas, mesas, hotel e traslados. 85 avaliações, 5.0★ no Google."
+    },
+    "concierge": {
+      "title": "Travel Concierge em Mendoza | Caro Travel",
+      "description": "Organizamos a estadia completa: hotel, reservas de vinícolas e restaurantes, roteiro e motorista privativo."
+    },
+    "contact": {
+      "title": "Contato | Caro Travel Mendoza",
+      "description": "Fale com a gente no WhatsApp e montamos sua viagem a Mendoza. Resposta no mesmo dia."
+    }
+  },
+  "nav": {
+    "wineTours": "Vinícolas",
+    "mountain": "Alta Montanha",
+    "concierge": "Travel Concierge",
+    "contact": "Contato",
+    "cta": "Montar minha viagem"
+  },
+  "ticker": {
+    "message": "Oferta de temporada — {{discount}} OFF reservando sua experiência pelo WhatsApp",
+    "endsIn": "Termina em",
+    "cta": "Reservar agora"
+  },
+  "hero": {
+    "eyebrow": "Mendoza · Argentina",
+    "title": "Mendoza",
+    "titleLine2": "Sua viagem, do início ao fim",
+    "subtitle": "Não é só transporte. Desenhamos a viagem inteira: quais vinícolas, qual mesa, qual hotel, que horas. Você só chega.",
+    "ctaPrimary": "Montar minha viagem no WhatsApp",
+    "ctaSecondary": "Ver experiências",
+    "trustLine": "85 avaliações · 5.0★ no Google",
+    "reassurance": "Respondemos no mesmo dia, sem bots",
+    "trustHeadline": "Excelente servicio en todos los traslados. 100% recomendable. Ella muy buena onda, predispuesta, paciente, nada negativo para decir. Lo volvería a elegir sin dudas.",
+    "trustQuoteLink": "Ver no Maps"
+  },
+  "positioning": {
+    "eyebrow": "A diferença",
+    "titleLead": "A maioria leva você.",
+    "titleClaim": "A gente monta a viagem.",
+    "body": "Um traslado leva de A a B. Nós decidimos qual é o A, qual é o B e por que nessa ordem. Sabemos qual vinícola abre na segunda, qual tem a melhor mesa ao meio-dia e qual não compensa o desvio. Isso não se improvisa na véspera.",
+    "points": {
+      "curation": {
+        "title": "Curadoria, não catálogo",
+        "body": "As vinícolas são escolhidas pelo que você bebe e quer ver, não por quem paga comissão."
+      },
+      "private": {
+        "title": "Sempre privativo",
+        "body": "Você nunca divide o veículo com desconhecidos. Até 10 pessoas. O horário é seu, não de uma lista de passageiros."
+      },
+      "bilingual": {
+        "title": "Motorista-guia bilíngue",
+        "body": "A mesma pessoa dirige, explica e resolve. Sem intérprete no meio nem guia que some na metade do caminho."
+      },
+      "whole": {
+        "title": "A viagem completa",
+        "body": "Hotel, reservas, almoços, aeroporto. Se acontece em Mendoza, a coordenação é nossa."
+      }
+    }
+  },
+  "experiences": {
+    "eyebrow": "Experiências",
+    "hero": {
+      "line1": "Descubra",
+      "line2": "Mendoza",
+      "lead": "Vinícolas ao pé dos Andes, alta montanha e vales de altitude. Uma viagem privativa, desenhada inteiramente para você.",
+      "cta": "Comece sua viagem",
+      "scroll": "Descobrir",
+      "badge": "Mendoza · Argentina"
+    },
+    "title": "Escolha por onde começar",
+    "subtitle": "Cada experiência é privativa e ajustada ao seu grupo. Se nenhuma encaixa exatamente, montamos do zero.",
+    "viewAll": "Ver todas as experiências",
+    "viewOne": "Ver experiência",
+    "prev": "Experiência anterior",
+    "next": "Próxima experiência",
+    "durationLabel": "Duração",
+    "wineriesLabel": "Vinícolas",
+    "guestsLabel": "Até",
+    "guestsUnit": "pessoas",
+    "hours": "horas",
+    "categories": {
+      "wine": "Vinícolas",
+      "mountain": "Alta montanha",
+      "transfer": "Traslados",
+      "bespoke": "Sob medida"
+    },
+    "cta": "Consultar",
+    "priceOnRequest": "Preço sob consulta",
+    "fullDayWine": {
+      "title": "Dia Completo de Vinícolas",
+      "summary": "Três vinícolas na ordem certa para o dia ter um arco: algo fresco para abrir, almoço onde vale a pena almoçar e o tinto que justifica a viagem no fim.",
+      "alt": "Cacho de uvas maduras na parreira, com as fileiras do vinhedo se perdendo em direção à montanha",
+      "highlights": [
+        "Curadoria e reserva de 3 vinícolas",
+        "Almoço coordenado e reservado",
+        "Luján de Cuyo ou Vale de Uco",
+        "Porta a porta do seu hotel"
+      ]
+    },
+    "halfDayWine": {
+      "title": "Meio Dia — Uma Vinícola",
+      "summary": "Para aquele meio dia que você não queria desperdiçar. Uma vinícola bem escolhida, com degustação e almoço sem pressa.",
+      "alt": "Mãos segurando cachos de uvas brancas recém-colhidas no vinhedo",
+      "highlights": [
+        "Curadoria e reserva de 1 vinícola",
+        "Degustação e almoço",
+        "Ideal para o dia de chegada ou saída",
+        "Porta a porta do seu hotel"
+      ]
+    },
+    "highMountain": {
+      "title": "Alta Montanha e Aconcágua",
+      "summary": "A rota rumo ao Chile até o mirante do Aconcágua. Puente del Inca, Uspallata e a mudança de paisagem que mostra que Mendoza não é só vinho.",
+      "alt": "Vista aérea dos picos nevados dos Andes emergindo entre as nuvens",
+      "highlights": [
+        "Mirante do Aconcágua",
+        "Puente del Inca e Uspallata",
+        "Paradas para fotos sem pressa",
+        "Almoço de montanha organizado"
+      ]
+    },
+    "ucoValley": {
+      "title": "Vale de Uco",
+      "summary": "Onde está acontecendo o mais interessante do vinho argentino. Vinícolas de altitude com os Andes ao fundo e arquitetura que já vale a viagem.",
+      "alt": "Vista aérea de um vinhedo no Vale de Uco ao lado de um canal de irrigação, com a cordilheira ao fundo",
+      "highlights": [
+        "Três vinícolas de altitude",
+        "Almoço de frente para os Andes",
+        "Enólogos e vinhedos de altitude",
+        "Dia completo"
+      ]
+    },
+    "lasLenas": {
+      "title": "Las Leñas",
+      "summary": "Um dos centros de esqui mais importantes da América do Sul, um dia inteiro desde Mendoza. Na temporada, neve e pistas; no resto do ano, uma estrada de alta montanha que vale a pena só pela paisagem.",
+      "alt": "Picos escarpados e nevados da cordilheira em Las Leñas",
+      "highlights": [
+        "Centro de esqui Las Leñas",
+        "Estrada de alta montanha",
+        "Paisagem andina o ano todo",
+        "Dia inteiro desde Mendoza"
+      ]
+    },
+    "bespoke": {
+      "title": "Experiência Sob Medida",
+      "summary": "Você conta o que gosta de beber, quantos dias tem e com quem viaja. A gente monta o resto e manda por escrito antes de você fechar.",
+      "alt": "Taça de vinho tinto sobre um barril de madeira, pronta para a degustação",
+      "highlights": [
+        "Roteiro próprio",
+        "Até 10 pessoas",
+        "Combina vinícolas e montanha",
+        "Ajustado até ficar certo"
+      ]
+    },
+    "priceFrom": "A partir de",
+    "priceLabel": "Preço"
+  },
+  "concierge": {
+    "eyebrow": "Travel Concierge",
+    "title": "Podemos cuidar de Mendoza inteira",
+    "subtitle": "A maioria dos clientes começa pedindo um traslado — e termina deixando a viagem toda com a gente. É mais simples para você, e a viagem fica melhor.",
+    "body": "Mesa naquele restaurante que você quer, às 21h de um sábado? Não é fácil conseguir se você não é daqui. Nós já temos essas relações — e usamos por você.",
+    "body2": "Coordenamos hotel, hospedagem, reservas de vinícolas, restaurantes, roteiro, motorista, aeroporto, degustações e acessos VIP. Você conta que tipo de viagem quer viver; nós cuidamos do resto.",
+    "cta": "Conte que viagem você quer viver",
+    "stepsTitle": "Como funciona",
+    "steps": {
+      "tellUs": {
+        "title": "Você conta sua viagem",
+        "body": "Datas, com quem você vem, o que te interessa (vinho, gastronomia, montanha, vida noturna) e que nível de hospedagem você busca."
+      },
+      "wePlan": {
+        "title": "Montamos o roteiro e fazemos as reservas",
+        "body": "Vinícolas, restaurantes, hospedagem, eventos — coordenado com as relações que já temos em Mendoza."
+      },
+      "youArrive": {
+        "title": "Você chega e aproveita",
+        "body": "Um motorista-anfitrião bilíngue te acompanha de ponto a ponto; seguimos disponíveis durante toda a sua estadia se algo mudar."
+      }
+    },
+    "pillarsTitle": "Tudo o que coordenamos por você",
+    "pillars": {
+      "wineries": {
+        "title": "Vinícolas e enoturismo",
+        "body": "Reservas em vinícolas boutique que não aceitam sem reserva, degustações guiadas e, quando cabe, acesso a espaços que não estão abertos ao público geral."
+      },
+      "stay": {
+        "title": "Hospedagem",
+        "body": "De um Airbnb no lugar certo a um hotel boutique em Chacras de Coria ou Luján de Cuyo. Filtramos e coordenamos de acordo com seu orçamento e estilo — você não perde tempo comparando 40 abas."
+      },
+      "restaurants": {
+        "title": "Restaurantes e gastronomia",
+        "body": "Mesa no lugar que você pediu, na hora que você pediu — mesmo em fins de semana de alta demanda. Temos as relações; usamos por você."
+      },
+      "events": {
+        "title": "Eventos e acessos VIP",
+        "body": "Ingressos para eventos de temporada (Festa da Vindima, shows, jantares fechados em vinícolas) e acessos que normalmente exigem contatos locais."
+      },
+      "itinerary": {
+        "title": "Roteiro sob medida",
+        "body": "Sua viagem montada dia a dia de acordo com o que te interessa — não um pacote genérico. Ajustamos ao longo do caminho se algo mudar."
+      },
+      "transfers": {
+        "title": "Traslados e aeroporto",
+        "body": "A base de tudo: recebemos você no aeroporto e te levamos entre cada ponto do roteiro com um motorista-anfitrião dedicado a você."
+      }
+    },
+    "partnersTitle": "Com quem trabalhamos",
+    "partnersIntro": "Estas são algumas das experiências mais procuradas por quem viaja com a gente — e só uma parte do que temos para oferecer. Conte o que você gosta e montamos algo sob medida.",
+    "partners": {
+      "jeanBousquet": {
+        "name": "Jean Bousquet",
+        "type": "Vinícola",
+        "location": "Tupungato, Valle de Uco",
+        "note": "Vinhos orgânicos e almoço harmonizado em seu restaurante — imperdível para um dia no Valle de Uco."
+      },
+      "penedoBorges": {
+        "name": "Penedo Borges",
+        "type": "Vinícola boutique",
+        "location": "Alto Agrelo, Luján de Cuyo",
+        "note": "Vinhedo único, produção pequena e certificação B Corp — para quem busca algo mais íntimo que o circuito das grandes vinícolas."
+      },
+      "lamadrid": {
+        "name": "Lamadrid Estate Wines",
+        "type": "Vinícola histórica",
+        "location": "Las Compuertas, Luján de Cuyo",
+        "note": "Casarão de 1890, restaurante próprio (Los Bocheros) e até hospedagem boutique — um lugar para curtir com calma."
+      },
+      "altavista": {
+        "name": "Altavista",
+        "type": "Vinícola de raiz franco-argentina",
+        "location": "Chacras de Coria, Luján de Cuyo",
+        "note": "Prédio histórico de 1899 com restaurante próprio (Assemblage) — uma experiência de alto padrão a minutos da cidade."
+      },
+      "olibo": {
+        "name": "Olibo",
+        "type": "Olivícola (oleoteca)",
+        "location": "Produção em Lavalle, sala de degustação no centro de Mendoza",
+        "note": "Uma experiência diferente, com azeites autorais e sabores locais — um respiro dentro de um dia dedicado ao vinho."
+      }
+    }
+  },
+  "trust": {
+    "eyebrow": "Confiança",
+    "title": "85 pessoas nos avaliaram com 5.0",
+    "subtitle": "Nenhuma avaliação abaixo disso.",
+    "googleCta": "Ver avaliações no Google",
+    "stats": {
+      "rating": "Nota no Google",
+      "reviews": "Avaliações",
+      "private": "Experiências privativas",
+      "languages": "Idiomas"
+    }
+  },
+  "reviews": {
+    "title": "O que dizem quem viajou com a gente",
+    "source": "Avaliações do Google",
+    "cta": "Ver no Google"
+  },
+  "faq": {
+    "eyebrow": "Perguntas",
+    "title": "O que perguntam antes de reservar",
+    "items": [
+      {
+        "q": "Quanto custa?",
+        "a": "Depende da experiência, do tamanho do grupo e das vinícolas escolhidas. Mande as datas e quantas pessoas no WhatsApp e você recebe o orçamento fechado no mesmo dia."
+      },
+      {
+        "q": "Com quanta antecedência devo reservar?",
+        "a": "Quanto antes melhor, especialmente na vindima (março) e feriados, quando as melhores vinícolas e restaurantes lotam. Ainda assim, muitas vezes conseguimos resolver em cima da hora."
+      },
+      {
+        "q": "O passeio é privativo ou compartilhado?",
+        "a": "Sempre privativo. Você nunca divide o veículo com desconhecidos. Até 10 pessoas por grupo."
+      },
+      {
+        "q": "Vocês falam português?",
+        "a": "Sim. Atendemos em português, espanhol e inglês, e o motorista-guia é bilíngue — quem dirige é quem explica."
+      },
+      {
+        "q": "O almoço e as degustações estão incluídos?",
+        "a": "Coordenamos e reservamos os dois. Se estão incluídos no preço ou são pagos à parte fica explícito no orçamento, por escrito, antes de você confirmar."
+      },
+      {
+        "q": "Vocês organizam a viagem inteira, não só o passeio?",
+        "a": "Sim, e é o que mais fazemos. Hotel, reservas, restaurantes, aeroporto e roteiro dia a dia. Conte quantos dias você tem e montamos."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Conte que viagem você tem em mente",
+    "subtitle": "Respondemos no mesmo dia. Se for urgente, o WhatsApp é mais rápido.",
+    "whatsappCta": "Falar no WhatsApp",
+    "or": "ou deixe seus dados",
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "dates": "Datas aproximadas",
+      "guests": "Quantas pessoas",
+      "message": "O que você gostaria de fazer",
+      "messagePlaceholder": "Somos dois, chegamos dia 12 de março para quatro noites. Interessa vinícolas do Vale de Uco e um dia de montanha.",
+      "submit": "Abrir WhatsApp com minha consulta",
+      "sending": "Enviando…",
+      "success": "Recebido. Falamos com você ainda hoje.",
+      "error": "Não foi possível enviar. Fale com a gente no WhatsApp que resolvemos.",
+      "required": "Campo obrigatório",
+      "invalidEmail": "Verifique o e-mail",
+      "interest": "O que te interessa",
+      "interestAny": "Ainda não sei",
+      "optional": "(opcional)",
+      "datesPlaceholder": "12–16 de março",
+      "guestsPlaceholder": "2",
+      "waIntro": "Olá Caro Travel! Quero planejar uma viagem a Mendoza:",
+      "whatsappOpened": "Abrimos o WhatsApp com sua mensagem já escrita — é só enviar. Se não abriu, escreva para",
+      "privacy": "Usamos seus dados apenas para responder. Nunca os compartilhamos."
+    }
+  },
+  "whatsapp": {
+    "generic": "Olá Caro Travel, queria consultar sobre uma viagem a Mendoza.",
+    "experience": "Olá Caro Travel, tenho interesse na experiência \"{{name}}\". Podem enviar disponibilidade e preço?",
+    "concierge": "Olá Caro Travel, queria que vocês organizassem a viagem inteira a Mendoza (hotel, vinícolas e restaurantes).",
+    "promo": "Olá Caro Travel, vi a oferta de temporada no site — como faço para reservar com o desconto?",
+    "float": "Falar no WhatsApp"
+  },
+  "footer": {
+    "tagline": "Destination Management Company em Mendoza, Argentina.",
+    "explore": "Explorar",
+    "company": "Empresa",
+    "contact": "Contato",
+    "rights": "Todos os direitos reservados.",
+    "langLabel": "Idioma",
+    "services": {
+      "title": "Serviços",
+      "privateDriver": "Motorista privativo",
+      "airportTransfer": "Traslado aeroporto"
+    }
+  },
+  "a11y": {
+    "skipToContent": "Ir para o conteúdo principal",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "changeLanguage": "Mudar idioma"
+  },
+  "about": {
+    "approach": {
+      "steps": {
+        "listen": {
+          "title": "Ouvimos",
+          "body": "Conte o que você gosta, quantos dias tem e com quem viaja. Tudo começa aí."
+        },
+        "design": {
+          "title": "Desenhamos",
+          "body": "Montamos o roteiro completo e reservamos cada vinícola, mesa e traslado para você."
+        },
+        "accompany": {
+          "title": "Acompanhamos",
+          "body": "Seu motorista-guia segue no seu ritmo, resolve imprevistos e deixa você aproveitar."
+        }
+      }
+    }
+  },
+  "landings": {
+    "wineTours": {
+      "meta": {
+        "title": "Tour de Vinícolas Privativo em Mendoza | Caro Travel",
+        "description": "Tours de vinícolas privativos em Mendoza com motorista-guia bilíngue. Luján de Cuyo, Maipú e Valle de Uco. Sem comissões, com as mesas já reservadas. 5.0★."
+      },
+      "eyebrow": "Tour de vinícolas",
+      "h1": "Tour de vinícolas em Mendoza, sob medida para você",
+      "subtitle": "Sem vans compartilhadas nem roteiros engessados. Escolhemos as vinícolas com você, reservamos as mesas e levamos você: sempre privativo, no seu ritmo.",
+      "breadcrumb": "Tour de vinícolas",
+      "heroAlt": "Vista aérea de um vinhedo no Vale de Uco ao lado de um canal de irrigação, com a cordilheira ao fundo",
+      "intro": [
+        "Mendoza tem mais de mil vinícolas, e nem todas valem o seu dia. Sabemos quais recebem bem, quais harmonizam melhor e quais combinam com a época — por isso a lista é feita com você, não de um catálogo fixo.",
+        "Como não recebemos comissão das vinícolas, a recomendação é honesta. Dá para incluir um almoço entre os vinhedos, uma degustação premium ou uma parada no Valle de Uco com os Andes ao fundo. Você define o ritmo do dia."
+      ],
+      "included": {
+        "eyebrow": "O que inclui",
+        "title": "Tudo resolvido, da primeira taça à última",
+        "items": [
+          {
+            "title": "Motorista-guia bilíngue",
+            "body": "Você não dirige nada. Seu guia fala seu idioma e conhece cada estrada."
+          },
+          {
+            "title": "Reservas prontas",
+            "body": "As vinícolas e as mesas ficam confirmadas antes de você chegar."
+          },
+          {
+            "title": "Veículo privativo",
+            "body": "Só o seu grupo, até 10 pessoas. Sem estranhos a bordo."
+          },
+          {
+            "title": "Curadoria sem comissão",
+            "body": "Escolhemos pelo seu gosto, não por quem nos paga."
+          }
+        ]
+      },
+      "related": {
+        "title": "Experiências de vinícola"
+      },
+      "why": {
+        "title": "Por que escolher a Caro Travel"
+      },
+      "faqTitle": "Perguntas sobre o tour de vinícolas",
+      "faq": [
+        {
+          "q": "Quantas vinícolas por dia?",
+          "a": "Um dia completo cobre três vinícolas com almoço; meio dia, uma ou duas. Preferimos fazer cada visita bem a acumular carimbos."
+        },
+        {
+          "q": "Posso degustar sem me preocupar em dirigir?",
+          "a": "Sim. O motorista-guia dirige o dia todo, então você aproveita as degustações e a volta."
+        },
+        {
+          "q": "Dá para fazer sob medida?",
+          "a": "Totalmente. Você escolhe a região (Luján, Maipú ou Valle de Uco), o estilo de vinho e o ritmo, e montamos o dia em torno disso."
+        },
+        {
+          "q": "As degustações estão incluídas?",
+          "a": "As taxas de cada vinícola são combinadas conforme o que você escolher. Enviamos tudo detalhado antes de confirmar, sem surpresas."
+        }
+      ],
+      "ctaTitle": "Vamos montar seu dia entre vinícolas"
+    },
+    "privateDriver": {
+      "meta": {
+        "title": "Motorista Privativo em Mendoza — Bilíngue | Caro Travel",
+        "description": "Motorista privativo bilíngue em Mendoza para vinícolas, montanha e cidade. Um veículo só para o seu grupo, no seu ritmo. Sem dirigir, sem preocupações. 5.0★."
+      },
+      "eyebrow": "Motorista privativo",
+      "h1": "Um motorista privativo em Mendoza, à sua disposição",
+      "subtitle": "Um motorista-guia que fala seu idioma, conhece cada estrada e está só para você. Vinícolas, alta montanha ou a cidade — você faz o plano, nós dirigimos.",
+      "breadcrumb": "Motorista privativo",
+      "heroAlt": "Estrada reta em direção à cordilheira nevada dos Andes, ladeada por vinhedos",
+      "intro": [
+        "Dirigir na rota das vinícolas é a pior ideia de uma boa viagem: distâncias longas, placas confusas e vinho no meio. Um motorista privativo tira de você o volante e o estacionamento, e te dá alguém que sabe aonde ir.",
+        "Não é um carro que te deixa e vai embora. É um motorista-guia com você o dia todo, que ajusta o plano quando algo muda e conta o que você está vendo. Um veículo privativo, só para o seu grupo."
+      ],
+      "included": {
+        "eyebrow": "O que inclui",
+        "title": "Um dia inteiro sem tocar no volante",
+        "items": [
+          {
+            "title": "À sua disposição",
+            "body": "O carro e o motorista são seus pelo dia. Pare onde quiser."
+          },
+          {
+            "title": "Guia, não só motorista",
+            "body": "Conhece a região e te orienta — nunca um traslado impessoal."
+          },
+          {
+            "title": "Bilíngue",
+            "body": "Espanhol, inglês ou português. Você se entende sem esforço."
+          },
+          {
+            "title": "Privativo e seguro",
+            "body": "Veículo confortável, só o seu grupo, motorista profissional."
+          }
+        ]
+      },
+      "related": {
+        "title": "Para onde levamos você"
+      },
+      "why": {
+        "title": "Por que escolher a Caro Travel"
+      },
+      "faqTitle": "Perguntas sobre o motorista privativo",
+      "faq": [
+        {
+          "q": "O motorista fica o dia todo?",
+          "a": "Sim. Você reserva o dia completo (ou meio) e o motorista-guia fica à sua disposição do início ao fim."
+        },
+        {
+          "q": "Posso mudar o plano no caminho?",
+          "a": "Claro. Se quiser incluir uma parada ou ficar mais em algum lugar, ajustamos na hora."
+        },
+        {
+          "q": "Quantas pessoas cabem?",
+          "a": "Até 10, conforme o veículo. Sempre privativo: só o seu grupo viaja."
+        },
+        {
+          "q": "Serve para buscar no aeroporto?",
+          "a": "Sim, e também para traslados entre hotéis ou à montanha. Dá para combinar o traslado com o dia completo."
+        }
+      ],
+      "ctaTitle": "Reserve seu motorista para a viagem"
+    },
+    "airportTransfer": {
+      "meta": {
+        "title": "Traslado do Aeroporto de Mendoza — Privativo | Caro Travel",
+        "description": "Traslado privativo do aeroporto de Mendoza (MDZ) ao seu hotel ou vinícola. Motorista bilíngue esperando por você, sem filas nem surpresas. 5.0★."
+      },
+      "eyebrow": "Traslado aeroporto",
+      "h1": "Traslado privativo do aeroporto de Mendoza",
+      "subtitle": "Você desce do avião e seu motorista já está esperando. Um traslado direto, no seu idioma, ao seu hotel ou direto à primeira vinícola.",
+      "breadcrumb": "Traslado aeroporto",
+      "heroAlt": "Águas turquesa do reservatório de Potrerillos com os Andes nevados ao fundo",
+      "intro": [
+        "O aeroporto de Mendoza (MDZ) fica a 15 minutos do centro, mas chegar a um país novo, procurar um táxi e pechinchar o valor estraga a primeira hora da viagem. Com o traslado privativo, alguém espera com o seu nome e leva você direto.",
+        "E, se quiser, o traslado vira o começo da viagem: em vez do hotel, você começa por uma vinícola no caminho até a cidade. O mesmo motorista-guia que te recebe pode seguir com você o resto do dia."
+      ],
+      "included": {
+        "eyebrow": "O que inclui",
+        "title": "Da esteira de bagagem ao hotel, sem atrito",
+        "items": [
+          {
+            "title": "Recepção dentro",
+            "body": "Seu motorista está no desembarque com o seu nome."
+          },
+          {
+            "title": "Preço fechado",
+            "body": "Você sabe o custo antes de entrar. Sem taxímetro nem surpresas."
+          },
+          {
+            "title": "Bilíngue",
+            "body": "Você é recebido por alguém que fala seu idioma desde o primeiro minuto."
+          },
+          {
+            "title": "Porta a porta",
+            "body": "Direto ao hotel — ou à primeira vinícola, se quiser já começar."
+          }
+        ]
+      },
+      "related": {
+        "title": "Some um dia à sua chegada"
+      },
+      "why": {
+        "title": "Por que escolher a Caro Travel"
+      },
+      "faqTitle": "Perguntas sobre o traslado",
+      "faq": [
+        {
+          "q": "Onde encontro o motorista?",
+          "a": "Na porta do desembarque, com uma placa com seu nome. Acompanhamos seu voo caso adiante ou atrase."
+        },
+        {
+          "q": "E se meu voo atrasar?",
+          "a": "Monitoramos o voo e ajustamos a espera sem custo extra. Um atraso não faz você perder o traslado."
+        },
+        {
+          "q": "Posso ir direto a uma vinícola?",
+          "a": "Sim. Muitos começam a viagem com uma vinícola no caminho do aeroporto à cidade. Combinamos isso com você."
+        },
+        {
+          "q": "Vocês fazem o traslado de volta também?",
+          "a": "Sim, levamos você de volta ao aeroporto com tempo de sobra. Dá para reservar os dois traslados de uma vez."
+        }
+      ],
+      "ctaTitle": "Reserve seu traslado do aeroporto"
+    }
+  }
+}

@@ -1,0 +1,547 @@
+@import 'tailwindcss';
+
+/*
+  Caro Travel — design system v2 (taste-skill overhaul).
+
+  Register: dark cinematic editorial. The previous system was warm-limestone +
+  Malbec + brass, which is the exact beige+oxblood+brass premium-consumer palette
+  the taste-skill bans as the AI default. This overhaul commits to a different
+  family: a petrol-night canvas (cordillera at dusk, not warm-neutral) that makes
+  the vineyard / Andes photography glow like a gallery wall, off-white type, ONE
+  saturated warm accent — burnt sienna, the colour of golden hour over the
+  mountains — and a secondary vineyard green used sparingly so accent moments
+  don't all lean on the same hue.
+
+  Theme is LOCKED dark (taste-skill 4.11): one theme, no mid-page inversion.
+  All colours OKLCH so lightness steps stay perceptually even. Contrast verified:
+  ink-muted on canvas clears 4.5:1; canvas-on-ember clears 4.5:1 for buttons.
+
+  Fonts are self-hosted (taste-skill 3.A: never <link> Google Fonts in prod).
+  Display: Bricolage Grotesque (a display grotesque with real personality — not
+  Fraunces, which is on the reflex-reject list). Body: Hanken Grotesk (humanist,
+  warm, highly legible). Pairing is on the display/humanist contrast axis.
+*/
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/fonts/bricolage.woff2') format('woff2');
+  font-weight: 300 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('/fonts/hanken.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@theme {
+  /* Surfaces — petrol night, cordillera-at-dusk cast (hue 235, was warm 52).
+     Same lightness steps as before, just re-tinted cool so the ember reads
+     with more temperature contrast against it. */
+  --color-canvas: oklch(0.150 0.018 235);
+  --color-surface: oklch(0.192 0.020 235);
+  --color-surface-2: oklch(0.238 0.022 235);
+
+  /* Ink — off-white, re-tinted to match the cool canvas. Primary body on canvas ≈ 15:1 */
+  --color-ink: oklch(0.958 0.006 235);
+  --color-ink-soft: oklch(0.808 0.008 235);
+  /* Muted still clears 4.5:1 on canvas. Do not dim past this. */
+  --color-ink-muted: oklch(0.680 0.012 235);
+
+  /* Ember — the single warm accent. Burnt sienna, saturated, NOT muted brass.
+     Chroma pushed up from 0.150 — on the near-black canvas the original read
+     as muted rather than "alive"; this keeps the same hue/lightness (still a
+     single accent, still clears 4.5:1 on canvas) but lets it actually carry. */
+  --color-ember: oklch(0.672 0.178 46);
+  --color-ember-deep: oklch(0.590 0.162 44);
+  --color-ember-wash: oklch(0.300 0.072 46);
+
+  /* Secondary — vineyard green. The ember's complement, used sparingly for
+     tags/links/highlights so not every accent moment leans on the same hue. */
+  --color-secondary: oklch(0.60 0.10 152);
+  --color-secondary-deep: oklch(0.42 0.09 152);
+  --color-secondary-wash: oklch(0.27 0.045 152);
+
+  /* Hairlines on dark */
+  --color-line: oklch(0.98 0.01 235 / 0.12);
+  --color-line-strong: oklch(0.98 0.01 235 / 0.26);
+
+  --font-display: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 10px;
+
+  /* Motion — settled, exponential ease-out. Luxury does not bounce. */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/*
+  Bone section — a deliberate, one-off light break in the otherwise locked-dark
+  theme (see the note at the top of this file), scoped to the Reviews section
+  only: the reviews should read as a bright, real Google-Maps card wall, not
+  sit embedded in the same near-black canvas as the rest of the page. Because
+  every ink/surface/line utility in Tailwind v4 compiles to `var(--color-*)`
+  rather than a baked-in value, overriding these custom properties on the
+  section wrapper re-themes everything inside it — the cards, borders and text
+  in Reviews.tsx don't need a single class changed.
+*/
+.bone-section {
+  --color-canvas: oklch(0.95 0.016 75);
+  --color-surface: oklch(0.99 0.008 80);
+  --color-surface-2: oklch(0.905 0.018 72);
+  --color-ink: oklch(0.24 0.020 50);
+  --color-ink-soft: oklch(0.36 0.018 50);
+  --color-ink-muted: oklch(0.44 0.016 50);
+  --color-line: oklch(0.30 0.02 50 / 0.14);
+  --color-line-strong: oklch(0.30 0.02 50 / 0.28);
+}
+
+/*
+  The header pill is pure backdrop-blur with no painted background (see
+  Header.tsx), so it reads as whatever's behind it — over the dark canvas
+  that's the near-black bg with light-ink text, but over .bone-section
+  (Reviews) the blur picks up that section's near-white background while
+  the header's own text/border vars stayed on the global dark-theme values,
+  so light ink text sat on a now-light pill. Header toggles this class on
+  while the pill overlaps that section; it copies just the ink/line vars
+  from .bone-section (not canvas/surface, which the header doesn't paint).
+*/
+.header-on-light {
+  --color-ink: oklch(0.24 0.020 50);
+  --color-ink-soft: oklch(0.36 0.018 50);
+  --color-ink-muted: oklch(0.44 0.016 50);
+  --color-line: oklch(0.30 0.02 50 / 0.14);
+  --color-line-strong: oklch(0.30 0.02 50 / 0.28);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    /* Guards against side-scroll from full-bleed decorative pieces (hero
+       photo scale animations, marquees, blurred glow washes) that sit a few
+       px past the viewport edge by design and rely on an ancestor's own
+       `overflow-hidden` to clip — that clipping keeps them out of the
+       ancestor's scrollable area, but subpixel layout still occasionally
+       let a couple px of real horizontal scroll leak through to the page. */
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-synthesis-weight: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Display type: Bricolage, tight but never touching (floor -0.02em) */
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1.02;
+    text-wrap: balance;
+    font-optical-sizing: auto;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Light type on dark reads lighter; give body a touch more line-height */
+  :focus-visible {
+    outline: 2px solid var(--color-ember);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background-color: var(--color-ember);
+    color: var(--color-canvas);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility measure {
+  max-width: 64ch;
+}
+
+/* Lenis smooth-scroll requirements (global scroll controller). */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/*
+  Kicker — the restrained replacement for the old eyebrow. Ember, not grey caps.
+  Taste-skill budget: max 1 per 3 sections. Used deliberately, never as scaffolding.
+*/
+@utility kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-ember);
+}
+@utility kicker-line {
+  /* a short ember rule that reads as a mark, not a label */
+  width: 1.75rem;
+  height: 1px;
+  background: var(--color-ember);
+}
+
+/* Base state for the timeline rail fill: fully filled, so prerendered HTML,
+   no-JS clients and browsers without view() support all see a solid rail. */
+[data-rail-fill] {
+  transform-origin: left;
+  transform: scaleX(1);
+}
+[data-rail-fill="y"] {
+  transform-origin: top;
+  transform: scaleY(1);
+}
+
+/*
+  Scroll reveal — SEO-safe by construction. The base state is fully visible, so
+  the prerendered HTML, no-JS clients, headless crawlers and reduced-motion users
+  all see content. Only browsers that support scroll-driven animations AND allow
+  motion get the entrance. Nothing is ever gated behind JS. (taste-skill 5.D)
+*/
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Section reveal: rise + a touch of scale + a soft blur-off, so content
+       resolves into place rather than just fading. Base state is fully visible,
+       so prerender / no-JS / crawlers are unaffected. */
+    [data-reveal] {
+      animation: reveal-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 26%;
+    }
+    @keyframes reveal-rise {
+      from {
+        opacity: 0;
+        transform: translateY(44px) scale(0.985);
+        filter: blur(6px);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+        filter: blur(0);
+      }
+    }
+
+    /* Staggered children: grids and lists resolve item by item as they enter. */
+    [data-reveal-stagger] > * {
+      animation: reveal-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
+    [data-reveal-stagger] > *:nth-child(2) { animation-range: entry 3% cover 27%; }
+    [data-reveal-stagger] > *:nth-child(3) { animation-range: entry 6% cover 30%; }
+    [data-reveal-stagger] > *:nth-child(4) { animation-range: entry 9% cover 33%; }
+    [data-reveal-stagger] > *:nth-child(5) { animation-range: entry 11% cover 35%; }
+    [data-reveal-stagger] > *:nth-child(6) { animation-range: entry 13% cover 37%; }
+    [data-reveal-stagger] > *:nth-child(7) { animation-range: entry 15% cover 39%; }
+
+    /* How-it-works timeline: rail fill and per-step opacity share one named
+       view-timeline sourced from the container. Step 1 starts already
+       revealed and the rail starts already filled to its marker — both
+       begin moving during entry (before the block is fully contained),
+       so there's no dead scroll before step 2 starts. */
+    [data-steps-timeline] {
+      view-timeline-name: --steps-tl;
+      view-timeline-axis: block;
+    }
+    [data-rail-fill] {
+      animation: rail-fill-x linear both;
+      animation-timeline: --steps-tl;
+      animation-range: entry 50% contain 80%;
+    }
+    [data-rail-fill="y"] {
+      animation-name: rail-fill-y;
+    }
+    @keyframes rail-fill-x {
+      from { transform: scaleX(0.333); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes rail-fill-y {
+      from { transform: scaleY(0.333); }
+      to { transform: scaleY(1); }
+    }
+    [data-step-fade] {
+      animation: reveal-fade linear both;
+      animation-timeline: --steps-tl;
+    }
+    [data-step-fade="1"] { animation-range: entry 50% contain 40%; }
+    [data-step-fade="2"] { animation-range: contain 40% contain 80%; }
+    @keyframes reveal-fade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Hero load-in: plays once on first paint, base state visible */
+    [data-enter] > * {
+      animation: enter-rise 1s var(--ease-out-expo) both;
+    }
+    [data-enter] > *:nth-child(2) { animation-delay: 0.09s; }
+    [data-enter] > *:nth-child(3) { animation-delay: 0.18s; }
+    [data-enter] > *:nth-child(4) { animation-delay: 0.27s; }
+    [data-enter] > *:nth-child(5) { animation-delay: 0.36s; }
+    @keyframes enter-rise {
+      from {
+        opacity: 0;
+        transform: translateY(26px);
+        filter: blur(4px);
+      }
+      to {
+        opacity: 1;
+        transform: none;
+        filter: blur(0);
+      }
+    }
+  }
+}
+
+/* Card hover lift — physical response on pointer, transform-only. */
+@media (prefers-reduced-motion: no-preference) {
+  .lift {
+    transition:
+      transform 0.5s var(--ease-out-expo),
+      box-shadow 0.5s var(--ease-out-expo);
+  }
+  .lift:hover {
+    transform: translateY(-6px);
+  }
+}
+
+/* Gentle float — for decorative icon accents (closing CTA plane, etc). Never on
+   content the visitor reads, so a small perpetual loop is fine even here. */
+@media (prefers-reduced-motion: no-preference) {
+  .float-drift {
+    animation: float-drift 6s ease-in-out infinite;
+  }
+  @keyframes float-drift {
+    0%, 100% {
+      transform: translate(0, 0) rotate(-12deg);
+    }
+    50% {
+      transform: translate(-8px, -14px) rotate(-8deg);
+    }
+  }
+}
+
+/*
+  Ambient video — kill the native "start playback" affordance.
+  Chromium/WebKit render a big centered play-button overlay on muted/autoplay
+  <video> elements whenever autoplay hasn't (yet) succeeded — as an
+  accessibility affordance, independent of the `controls` attribute. Setting
+  `controls={false}` in React removes the controls BAR but does not touch
+  this separate pseudo-element, so it can still appear sitting on top of the
+  poster on desktop Chrome/Edge/Safari even though our video is intentionally
+  controls-less and ambient-only. These ::-webkit-* rules are the standard,
+  documented way to suppress it; unsupported engines just ignore the rule.
+*/
+.ambient-video::-webkit-media-controls,
+.ambient-video::-webkit-media-controls-start-playback-button,
+.ambient-video::-webkit-media-controls-play-button,
+.ambient-video::-webkit-media-controls-panel {
+  display: none !important;
+  -webkit-appearance: none;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Ken-Burns drift on hero photography — subtle, slow, reduced-motion aware */
+@media (prefers-reduced-motion: no-preference) {
+  .kenburns {
+    animation: kenburns 22s var(--ease-out-expo) both;
+  }
+  @keyframes kenburns {
+    from {
+      transform: scale(1.08);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+}
+
+/*
+  ─────────────────────────────────────────────────────────────────────────────
+  Design system v2 — motion & material additions (mobile-first cinematic layer)
+  Everything here is transform/opacity only, reduced-motion aware, and degrades
+  to a fully static, prerender-safe base state.
+  ─────────────────────────────────────────────────────────────────────────────
+*/
+
+/*
+  Film grain — the single most effective "expensive" cue on dark photography.
+  Fixed + pointer-events-none so it never triggers repaints on scroll (6.E).
+  SVG feTurbulence baked as a data URI: no network, no DOM cost while scrolling.
+*/
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  pointer-events: none;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/*
+  Kinetic marquee — the regions strip. Reads as the breadth of territory Caro
+  Travel covers. The track holds the list twice so the -50% translate loops
+  seamlessly. Paused entirely under reduced motion. A second, deliberate
+  marquee instance (the promo ticker, above the header — see .ticker-track
+  below) reuses this same @keyframes at a different speed; two is the
+  explicit exception to the former one-marquee rule, not a drift back to it.
+*/
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track {
+    animation: marquee 38s linear infinite;
+  }
+  .marquee-group:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+/*
+  Promo ticker — the urgency strip above the header. Tighter edge fade (the
+  bar is short, an 8% mask would eat too much of the visible text) and a
+  faster loop than the regions marquee, since the bar itself is much shorter.
+*/
+.ticker-mask {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ticker-track {
+    /* 22s base, slowed 30% per request. */
+    animation: marquee 29s linear infinite;
+  }
+  .ticker-group:hover .ticker-track {
+    animation-play-state: paused;
+  }
+}
+
+/* Hides the scrollbar on the mobile/tablet experiences rail — the snap
+   points and edge-peek are the scroll affordance, a visible track would be
+   redundant chrome on a touch-first interaction. */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* A soft ember glow used behind key focal points (hero copy, numerals). */
+.ember-glow {
+  background: radial-gradient(60% 60% at 50% 50%, oklch(0.672 0.15 46 / 0.22), transparent 70%);
+}
+
+/* Hairline that fades at both ends — a rule that reads as drawn, not boxed. */
+.rule-fade {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-line-strong), transparent);
+}
+
+/*
+  Reveal-on-scroll for elements Motion doesn't drive. Base state visible so the
+  prerendered HTML, no-JS and crawlers are unaffected (5.D / SEO-safe).
+*/
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    [data-rise] {
+      animation: reveal-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+  }
+}
+
+/*
+  ─────────────────────────────────────────────────────────────────────────────
+  Cinematic experiences hero — atmospheric motion primitives.
+  All transform/opacity, GPU-composited, and killed by the global reduced-motion
+  rule above (which zeroes every animation-duration). GSAP layers the scroll-tied
+  camera work on top; these keyframes only carry the ambient, self-running life
+  (drifting dust, slow clouds, the scroll cue) so nothing here depends on JS.
+  ─────────────────────────────────────────────────────────────────────────────
+*/
+@media (prefers-reduced-motion: no-preference) {
+  /* Atmospheric dust motes: a slow vertical rise with a lateral sway. Each
+     particle's --dx / --dur / delay are set inline so the field never marches
+     in lockstep. will-change hints the compositor; opacity is handled inline. */
+  .hero-particle {
+    animation: hero-float var(--dur, 16s) ease-in-out var(--delay, 0s) infinite;
+    will-change: transform;
+  }
+  @keyframes hero-float {
+    0%   { transform: translate3d(0, 0, 0); }
+    50%  { transform: translate3d(var(--dx, 12px), -46px, 0); }
+    100% { transform: translate3d(0, 0, 0); }
+  }
+
+  /* Soft cloud/light bodies drifting across the sky band, each independently. */
+  .hero-cloud {
+    animation: hero-drift var(--dur, 90s) linear var(--delay, 0s) infinite;
+    will-change: transform;
+  }
+  @keyframes hero-drift {
+    from { transform: translate3d(-8%, 0, 0); }
+    to   { transform: translate3d(108%, 0, 0); }
+  }
+
+  /* The scroll cue's dot falls and fades down the little rail, on a loop. */
+  .hero-scroll-dot {
+    animation: hero-scroll 2.1s var(--ease-out-expo) infinite;
+  }
+  @keyframes hero-scroll {
+    0%   { transform: translateY(0); opacity: 0; }
+    35%  { opacity: 1; }
+    75%  { transform: translateY(18px); opacity: 0; }
+    100% { transform: translateY(18px); opacity: 0; }
+  }
+}

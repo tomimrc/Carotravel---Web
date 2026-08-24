@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "home": {
+      "title": "Caro Travel — Viajes privados a medida en Mendoza",
+      "description": "Diseñamos tu viaje completo en Mendoza: bodegas, mesas, hotel y traslados privados. Chofer-guía bilingüe. 85 reseñas, 5.0★ en Google."
+    },
+    "concierge": {
+      "title": "Viaje a Medida en Mendoza | Caro Travel",
+      "description": "Organizamos tu estadía completa: alojamiento, reservas de bodegas y restaurantes, itinerario y chofer privado."
+    },
+    "contact": {
+      "title": "Contacto | Caro Travel Mendoza",
+      "description": "Escribinos por WhatsApp y armamos tu viaje a Mendoza. Respuesta el mismo día."
+    }
+  },
+  "nav": {
+    "wineTours": "Bodegas",
+    "mountain": "Alta Montaña",
+    "concierge": "Viaje a medida",
+    "contact": "Contacto",
+    "cta": "Armar mi viaje"
+  },
+  "ticker": {
+    "message": "Oferta de temporada — {{discount}} OFF reservando tu experiencia por WhatsApp",
+    "endsIn": "Termina en",
+    "cta": "Reservar ahora"
+  },
+  "hero": {
+    "eyebrow": "Mendoza · Argentina",
+    "title": "Mendoza",
+    "titleLine2": "",
+    "subtitle": "Diseñamos el viaje a tu medida: Desde tu llegada al aeropuerto, hasta qué bodegas visitar. Vos solo encargate de disfrutar.",
+    "ctaPrimary": "Armar mi viaje por WhatsApp",
+    "ctaSecondary": "Ver experiencias",
+    "trustLine": "85 reseñas · 5.0★ en Google",
+    "reassurance": "Respondemos el mismo día",
+    "trustHeadline": "Excelente servicio en todos los traslados. 100% recomendable. Ella muy buena onda, predispuesta, paciente, nada negativo para decir. Lo volvería a elegir sin dudas.",
+    "trustQuoteLink": "Ver en Maps"
+  },
+  "positioning": {
+    "eyebrow": "La diferencia",
+    "titleLead": "La mayoría te lleva.",
+    "titleClaim": "Nosotros lo diseñamos.",
+    "body": "Un traslado te lleva de A a B. Nosotros decidimos cuál es A, cuál es B, y por qué en ese orden. Conocemos qué bodega abre los lunes, cuál tiene la mejor mesa al mediodía y cuál no vale el desvío. Eso no se improvisa el día anterior.",
+    "points": {
+      "curation": {
+        "title": "Curaduría, no catálogo",
+        "body": "Elegimos las bodegas según lo que tomás y lo que querés ver, no según quién nos paga comisión."
+      },
+      "private": {
+        "title": "Siempre privado",
+        "body": "Nunca compartís vehículo. Hasta 10 personas. El horario lo definís vos, no una lista de pasajeros."
+      },
+      "bilingual": {
+        "title": "Chofer-guía bilingüe",
+        "body": "La misma persona maneja, explica y resuelve. No hay traductor de por medio ni un guía que se baja a mitad de camino."
+      },
+      "whole": {
+        "title": "El viaje completo",
+        "body": "Hotel, reservas, almuerzos, aeropuerto. Si está en Mendoza, lo coordinamos nosotros."
+      }
+    }
+  },
+  "experiences": {
+    "eyebrow": "Experiencias",
+    "hero": {
+      "line1": "Descubrí",
+      "line2": "Mendoza",
+      "lead": "Bodegas al pie de los Andes, alta montaña y valles de altura. Un viaje privado, diseñado entero alrededor tuyo.",
+      "cta": "Empezá tu viaje",
+      "scroll": "Descubrir",
+      "badge": "Mendoza · Argentina"
+    },
+    "title": "Elegí por dónde empezar",
+    "subtitle": "Cada una es privada y se ajusta a tu grupo. Si ninguna encaja exacto, la armamos desde cero.",
+    "viewAll": "Ver todas las experiencias",
+    "viewOne": "Ver experiencia",
+    "prev": "Experiencia anterior",
+    "next": "Experiencia siguiente",
+    "durationLabel": "Duración",
+    "wineriesLabel": "Bodegas",
+    "guestsLabel": "Hasta",
+    "guestsUnit": "personas",
+    "hours": "horas",
+    "categories": {
+      "wine": "Bodegas",
+      "mountain": "Alta montaña",
+      "transfer": "Traslados",
+      "bespoke": "A medida"
+    },
+    "cta": "Consultar",
+    "priceOnRequest": "Precio a consultar",
+    "fullDayWine": {
+      "title": "Día Completo de Bodegas",
+      "summary": "Tres bodegas elegidas para que la jornada tenga un arco: empezás con algo fresco, almorzás donde hay que almorzar y cerrás con el tinto que justifica el viaje.",
+      "alt": "Racimo de uvas maduras en la vid, con las hileras del viñedo perdiéndose hacia la montaña",
+      "highlights": [
+        "Curaduría y reserva de 3 bodegas",
+        "Coordinación del almuerzo",
+        "Luján de Cuyo o Valle de Uco",
+        "Puerta a puerta desde tu hotel"
+      ]
+    },
+    "halfDayWine": {
+      "title": "Medio Día — Una Bodega",
+      "summary": "Para cuando tenés medio día libre y no querés desperdiciarlo. Una bodega, bien elegida, con degustación y almuerzo sin apuro.",
+      "alt": "Manos sosteniendo racimos de uvas blancas recién cosechadas en el viñedo",
+      "highlights": [
+        "Curaduría y reserva de 1 bodega",
+        "Degustación y almuerzo",
+        "Ideal para día de llegada o salida",
+        "Puerta a puerta desde tu hotel"
+      ]
+    },
+    "highMountain": {
+      "title": "Alta Montaña y Aconcagua",
+      "summary": "La ruta a Chile hasta el mirador del Aconcagua. Puente del Inca, Uspallata y el cambio de paisaje que hace que Mendoza deje de ser solo vino.",
+      "alt": "Vista aérea de las cumbres nevadas de los Andes asomando entre las nubes",
+      "highlights": [
+        "Mirador del Aconcagua",
+        "Puente del Inca y Uspallata",
+        "Paradas fotográficas sin apuro",
+        "Almuerzo de montaña coordinado"
+      ]
+    },
+    "ucoValley": {
+      "title": "Valle de Uco",
+      "summary": "Donde está pasando lo más interesante del vino argentino. Bodegas de altura con los Andes de fondo y arquitectura que vale el viaje sola.",
+      "alt": "Vista aérea de un viñedo en el Valle de Uco junto a un canal de riego, con la cordillera de fondo",
+      "highlights": [
+        "Tres bodegas de altura",
+        "Almuerzo con vista a los Andes",
+        "Enólogos y viñedos de gran altura",
+        "Jornada completa"
+      ]
+    },
+    "lasLenas": {
+      "title": "Las Leñas",
+      "summary": "Uno de los centros de esquí más importantes de Sudamérica, a jornada completa desde Mendoza. En temporada, nieve y pistas; el resto del año, un camino de alta cordillera que vale el viaje solo por el paisaje.",
+      "alt": "Picos escarpados y nevados de la cordillera en Las Leñas",
+      "highlights": [
+        "Centro de esquí Las Leñas",
+        "Camino de alta cordillera",
+        "Paisaje andino todo el año",
+        "Jornada completa desde Mendoza"
+      ]
+    },
+    "bespoke": {
+      "title": "Experiencia a Medida",
+      "summary": "Nos contás qué te gusta tomar, cuántos días tenés y con quién viajás. Nosotros armamos el resto y te lo mandamos escrito antes de que reserves.",
+      "alt": "Copa de vino tinto sobre un barril de madera, lista para la degustación",
+      "highlights": [
+        "Itinerario propio",
+        "Hasta 10 personas",
+        "Combina bodegas y montaña",
+        "Se ajusta hasta que cierre"
+      ]
+    },
+    "priceFrom": "Desde",
+    "priceLabel": "Precio"
+  },
+  "concierge": {
+    "eyebrow": "Viaje a medida",
+    "title": "Podemos organizarte Mendoza entera",
+    "subtitle": "La mayoría de nuestros clientes arrancan pidiendo un traslado — y terminan dejándonos el viaje completo. Es más simple para vos, y sale mejor.",
+    "body": "¿Mesa en ese restaurante que querés, un sábado a las 21? No es fácil conseguirla si no sos de acá. Nosotros ya tenemos esas relaciones — y las usamos por vos.",
+    "body2": "Coordinamos hotel, alojamiento, reservas en bodegas, restaurantes, itinerario, chofer, aeropuerto, degustaciones y accesos VIP. Vos nos contás qué tipo de viaje querés vivir; nosotros armamos el resto.",
+    "cta": "Contanos qué viaje querés vivir",
+    "stepsTitle": "Cómo funciona",
+    "steps": {
+      "tellUs": {
+        "title": "Nos contás tu viaje",
+        "body": "Fechas, con quién venís, qué te interesa (vino, gastronomía, montaña, nightlife) y qué nivel de alojamiento buscás."
+      },
+      "wePlan": {
+        "title": "Armamos el itinerario y hacemos las reservas",
+        "body": "Bodegas, restaurantes, alojamiento, eventos — coordinado con las relaciones que ya tenemos en Mendoza."
+      },
+      "youArrive": {
+        "title": "Vos llegás y disfrutás",
+        "body": "Un chofer-anfitrión bilingüe te acompaña de punto a punto; seguimos disponibles durante toda tu estadía si algo cambia."
+      }
+    },
+    "pillarsTitle": "Todo lo que coordinamos por vos",
+    "pillars": {
+      "wineries": {
+        "title": "Bodegas y enoturismo",
+        "body": "Reservas en bodegas boutique que no toman walk-ins, degustaciones guiadas y, cuando aplica, acceso a espacios que no están abiertos al público general."
+      },
+      "stay": {
+        "title": "Alojamiento",
+        "body": "Desde un Airbnb con la ubicación justa hasta un hotel boutique en Chacras de Coria o Luján de Cuyo. Filtramos y coordinamos según tu presupuesto y estilo — vos no perdés tiempo comparando 40 pestañas."
+      },
+      "restaurants": {
+        "title": "Restaurantes y gastronomía",
+        "body": "Mesa en el lugar que pediste, a la hora que pediste — incluso en fines de semana de alta demanda. Tenemos las relaciones; las usamos por vos."
+      },
+      "events": {
+        "title": "Eventos y accesos VIP",
+        "body": "Entradas para eventos de temporada (Fiesta de la Vendimia, shows, cenas a puertas cerradas en bodegas) y accesos que normalmente requieren contactos locales."
+      },
+      "itinerary": {
+        "title": "Itinerario a medida",
+        "body": "Tu viaje armado día por día según lo que te interesa — no un paquete genérico. Ajustamos sobre la marcha si algo cambia."
+      },
+      "transfers": {
+        "title": "Traslados y aeropuerto",
+        "body": "La base de todo: te recibimos en el aeropuerto y te movemos entre cada punto del itinerario con un chofer-anfitrión dedicado a vos."
+      }
+    },
+    "partnersTitle": "Con quién trabajamos",
+    "partnersIntro": "Estas son de las experiencias más elegidas por quienes viajan con nosotros — y solo una parte de lo que tenemos para ofrecerte. Contanos qué te gusta y armamos algo a tu medida.",
+    "partners": {
+      "jeanBousquet": {
+        "name": "Jean Bousquet",
+        "type": "Bodega",
+        "location": "Tupungato, Valle de Uco",
+        "note": "Vinos orgánicos y almuerzo de pasos con maridaje en su restaurante — un imperdible para un día en el Valle de Uco."
+      },
+      "penedoBorges": {
+        "name": "Penedo Borges",
+        "type": "Bodega boutique",
+        "location": "Alto Agrelo, Luján de Cuyo",
+        "note": "Viñedo único, producción chica y certificación B Corp — para el cliente que busca algo más íntimo que el circuito de bodegas grandes."
+      },
+      "lamadrid": {
+        "name": "Lamadrid Estate Wines",
+        "type": "Bodega histórica",
+        "location": "Las Compuertas, Luján de Cuyo",
+        "note": "Casona de 1890, restaurante propio (Los Bocheros) y hasta alojamiento boutique — un lugar para tomarse el tiempo y disfrutarlo despacio."
+      },
+      "altavista": {
+        "name": "Altavista",
+        "type": "Bodega de raíz franco-argentina",
+        "location": "Chacras de Coria, Luján de Cuyo",
+        "note": "Edificio histórico de 1899 con restaurante propio (Assemblage) — una experiencia de alta gama a minutos de la ciudad."
+      },
+      "olibo": {
+        "name": "Olibo",
+        "type": "Olivícola (oleoteca)",
+        "location": "Producción en Lavalle, sala de cata en el centro de Mendoza",
+        "note": "Una experiencia distinta, entre aceites de autor y sabores locales — un lindo cambio de aire dentro de un día a puro vino."
+      }
+    }
+  },
+  "trust": {
+    "eyebrow": "Confianza",
+    "title": "85 personas nos calificaron con 5.0",
+    "subtitle": "Sin una sola reseña por debajo de eso.",
+    "googleCta": "Ver reseñas en Google",
+    "stats": {
+      "rating": "Puntaje en Google",
+      "reviews": "Reseñas",
+      "private": "Experiencias privadas",
+      "languages": "Idiomas"
+    }
+  },
+  "reviews": {
+    "title": "Lo que dicen quienes viajaron con nosotros",
+    "source": "Reseñas de Google",
+    "cta": "Ver en Google"
+  },
+  "faq": {
+    "eyebrow": "Preguntas",
+    "title": "Lo que nos preguntan antes de reservar",
+    "items": [
+      {
+        "q": "¿Cuánto sale?",
+        "a": "Depende de la experiencia, cuántos son y qué bodegas elijas. Escribinos por WhatsApp con las fechas y el grupo y te pasamos el presupuesto cerrado el mismo día, sin vueltas."
+      },
+      {
+        "q": "¿Con cuánta anticipación tengo que reservar?",
+        "a": "Cuanto antes mejor, sobre todo en vendimia (marzo) y fines de semana largos. Las mejores bodegas y restaurantes se llenan. Dicho eso, muchas veces resolvemos con pocos días si nos avisás."
+      },
+      {
+        "q": "¿El tour es privado o compartido?",
+        "a": "Siempre privado. Nunca vas a compartir vehículo con desconocidos. Hasta 10 personas por grupo."
+      },
+      {
+        "q": "¿Hablan inglés?",
+        "a": "Sí. El chofer-guía es bilingüe, así que la misma persona que maneja te explica todo. Atendemos también en portugués."
+      },
+      {
+        "q": "¿Incluye el almuerzo y las degustaciones?",
+        "a": "Coordinamos y reservamos ambos. Si están incluidos en el precio o se pagan aparte te lo aclaramos en el presupuesto, siempre por escrito y antes de que confirmes."
+      },
+      {
+        "q": "¿Me pueden organizar el viaje completo, no solo el tour?",
+        "a": "Sí, y es lo que más hacemos. Hotel, reservas, restaurantes, aeropuerto e itinerario día por día. Contanos cuántos días tenés y lo armamos."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Contanos qué viaje tenés en mente",
+    "subtitle": "Respondemos el mismo día. Si es urgente, WhatsApp es lo más rápido.",
+    "whatsappCta": "Escribir por WhatsApp",
+    "or": "o dejanos tus datos",
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "dates": "Fechas aproximadas",
+      "guests": "Cuántas personas",
+      "message": "Qué te gustaría hacer",
+      "messagePlaceholder": "Somos dos, llegamos el 12 de marzo por cuatro noches. Nos interesan bodegas de Valle de Uco y un día de montaña.",
+      "submit": "Abrir WhatsApp con la consulta",
+      "sending": "Enviando…",
+      "success": "Recibido. Te escribimos hoy mismo.",
+      "error": "No se pudo enviar. Escribinos por WhatsApp y lo resolvemos.",
+      "required": "Este campo es obligatorio",
+      "invalidEmail": "Revisá el email",
+      "interest": "Qué te interesa",
+      "interestAny": "Todavía no lo tengo definido",
+      "optional": "(opcional)",
+      "datesPlaceholder": "12–16 de marzo",
+      "guestsPlaceholder": "2",
+      "waIntro": "¡Hola Caro Travel! Quiero armar un viaje a Mendoza:",
+      "whatsappOpened": "Te abrimos WhatsApp con la consulta ya escrita — solo tenés que enviarla. Si no se abrió, escribinos a",
+      "privacy": "Usamos tus datos solo para responderte. No los compartimos con nadie."
+    }
+  },
+  "whatsapp": {
+    "generic": "Hola Caro Travel, quería consultar por un viaje a Mendoza.",
+    "experience": "Hola Caro Travel, me interesa la experiencia \"{{name}}\". ¿Me pasan disponibilidad y precio?",
+    "concierge": "Hola Caro Travel, quería que me organicen el viaje completo a Mendoza (hotel, bodegas y restaurantes).",
+    "promo": "Hola Caro Travel, vi la oferta de temporada en la web — ¿me cuentan cómo reservar con el descuento?",
+    "float": "Consultar por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Destination Management Company en Mendoza, Argentina.",
+    "explore": "Explorar",
+    "company": "Empresa",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados.",
+    "langLabel": "Idioma",
+    "services": {
+      "title": "Servicios",
+      "privateDriver": "Chofer privado",
+      "airportTransfer": "Traslado aeropuerto"
+    }
+  },
+  "a11y": {
+    "skipToContent": "Ir al contenido principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "changeLanguage": "Cambiar idioma"
+  },
+  "about": {
+    "approach": {
+      "steps": {
+        "listen": {
+          "title": "Escuchamos",
+          "body": "Nos contás qué te gusta, cuántos días tenés y con quién viajás. De ahí sale todo."
+        },
+        "design": {
+          "title": "Diseñamos",
+          "body": "Armamos el itinerario completo y reservamos cada bodega, mesa y traslado por vos."
+        },
+        "accompany": {
+          "title": "Acompañamos",
+          "body": "Tu chofer-guía te lleva a tu ritmo, resuelve imprevistos y te deja disfrutar."
+        }
+      }
+    }
+  },
+  "landings": {
+    "wineTours": {
+      "meta": {
+        "title": "Tours de Bodegas en Mendoza, Privados | Caro Travel",
+        "description": "Tours de bodegas privados en Mendoza con chofer-guía bilingüe. Luján de Cuyo, Maipú y Valle de Uco. Sin comisiones, con las mesas ya reservadas. 5.0★."
+      },
+      "eyebrow": "Tours de bodegas",
+      "h1": "Tours de bodegas en Mendoza, armados a tu medida",
+      "subtitle": "Nada de micros compartidos ni recorridos enlatados. Elegimos las bodegas con vos, reservamos las mesas y te llevamos: siempre privado, siempre a tu ritmo.",
+      "breadcrumb": "Tours de bodegas",
+      "heroAlt": "Vista aérea de un viñedo en el Valle de Uco junto a un canal de riego, con la cordillera de fondo",
+      "intro": [
+        "Mendoza tiene más de mil bodegas y no todas valen tu día. Nosotros conocemos cuáles reciben bien, cuáles maridan mejor y cuáles conviene según la época; por eso la lista se arma con vos y no con un catálogo fijo.",
+        "Como no cobramos comisión a las bodegas, la recomendación es honesta. Podés sumar un almuerzo entre viñedos, una cata de alta gama o una parada en Valle de Uco con los Andes de fondo. Vos decidís el pulso del día."
+      ],
+      "included": {
+        "eyebrow": "Qué incluye",
+        "title": "Todo resuelto, de la primera copa a la última",
+        "items": [
+          {
+            "title": "Chofer-guía bilingüe",
+            "body": "Manejás cero. Tu guía habla tu idioma y conoce cada camino."
+          },
+          {
+            "title": "Reservas hechas",
+            "body": "Las bodegas y las mesas quedan confirmadas antes de que llegues."
+          },
+          {
+            "title": "Vehículo privado",
+            "body": "Solo tu grupo, hasta 10 personas. Sin desconocidos a bordo."
+          },
+          {
+            "title": "Curaduría sin comisión",
+            "body": "Elegimos por tu gusto, no por quién nos paga."
+          }
+        ]
+      },
+      "related": {
+        "title": "Experiencias de bodega"
+      },
+      "why": {
+        "title": "Por qué elegir Caro Travel"
+      },
+      "faqTitle": "Preguntas sobre los tours de bodegas",
+      "faq": [
+        {
+          "q": "¿Cuántas bodegas se visitan en un día?",
+          "a": "En un día completo, tres bodegas con almuerzo; en medio día, una o dos. Preferimos calidad de visita antes que acumular sellos."
+        },
+        {
+          "q": "¿Puedo tomar sin preocuparme por manejar?",
+          "a": "Sí. El chofer-guía maneja todo el día; vos disfrutás las catas sin pensar en el volante ni en volver."
+        },
+        {
+          "q": "¿Se puede armar a medida?",
+          "a": "Totalmente. Elegís zona (Luján, Maipú o Valle de Uco), estilo de vino y ritmo, y armamos el día alrededor de eso."
+        },
+        {
+          "q": "¿Incluye el costo de las degustaciones?",
+          "a": "Las entradas y catas de cada bodega se coordinan según lo que elijas. Te pasamos todo detallado antes de confirmar, sin sorpresas."
+        }
+      ],
+      "ctaTitle": "Armemos tu día entre bodegas"
+    },
+    "privateDriver": {
+      "meta": {
+        "title": "Chofer Privado en Mendoza, Bilingüe | Caro Travel",
+        "description": "Chofer privado bilingüe en Mendoza para bodegas, montaña y ciudad. Vehículo solo para tu grupo, a tu ritmo. Sin manejar, sin preocupaciones. 5.0★ en Google."
+      },
+      "eyebrow": "Chofer privado",
+      "h1": "Chofer privado en Mendoza, a tu disposición",
+      "subtitle": "Un chofer-guía que habla tu idioma, conoce cada camino y está solo para vos. Bodegas, alta montaña o la ciudad: vos ponés el plan, nosotros manejamos.",
+      "breadcrumb": "Chofer privado",
+      "heroAlt": "Camino recto hacia la cordillera nevada de los Andes, bordeado de viñedos",
+      "intro": [
+        "Manejar en ruta de bodegas es la peor idea de un buen viaje: distancias largas, cartelería confusa y vino de por medio. Con un chofer privado te olvidás del volante y del estacionamiento, y ganás a alguien que sabe adónde ir.",
+        "No es un remís que te deja y se va. Es un chofer-guía que te acompaña todo el día, ajusta el plan si algo cambia y te cuenta lo que estás viendo. Vehículo privado, solo para tu grupo."
+      ],
+      "included": {
+        "eyebrow": "Qué incluye",
+        "title": "Un día entero sin tocar el volante",
+        "items": [
+          {
+            "title": "A tu disposición",
+            "body": "El auto y el chofer son tuyos por la jornada. Parás donde quieras."
+          },
+          {
+            "title": "Guía, no solo chofer",
+            "body": "Conoce la zona y te orienta; no es un traslado impersonal."
+          },
+          {
+            "title": "Bilingüe",
+            "body": "Español, inglés o portugués. Te entendés sin esfuerzo."
+          },
+          {
+            "title": "Privado y seguro",
+            "body": "Vehículo cómodo, solo tu grupo, conductor profesional."
+          }
+        ]
+      },
+      "related": {
+        "title": "Adónde te llevamos"
+      },
+      "why": {
+        "title": "Por qué elegir Caro Travel"
+      },
+      "faqTitle": "Preguntas sobre el chofer privado",
+      "faq": [
+        {
+          "q": "¿El chofer se queda todo el día?",
+          "a": "Sí. Reservás la jornada completa (o media) y el chofer-guía está a tu disposición de principio a fin."
+        },
+        {
+          "q": "¿Puedo cambiar el plan sobre la marcha?",
+          "a": "Claro. Si querés sumar una parada o quedarte más en un lugar, se ajusta en el momento."
+        },
+        {
+          "q": "¿Cuántas personas entran?",
+          "a": "Hasta 10 según el vehículo. Siempre privado: viaja solo tu grupo."
+        },
+        {
+          "q": "¿Sirve para llegar del aeropuerto?",
+          "a": "Sí, y también para traslados entre hoteles o a la montaña. Podemos combinar el traslado con el día completo."
+        }
+      ],
+      "ctaTitle": "Reservá tu chofer para el viaje"
+    },
+    "airportTransfer": {
+      "meta": {
+        "title": "Traslado del Aeropuerto de Mendoza — Privado | Caro Travel",
+        "description": "Traslado privado del aeropuerto de Mendoza (MDZ) a tu hotel o bodega. Chofer bilingüe esperándote, sin filas ni sorpresas. Precio a consultar. 5.0★."
+      },
+      "eyebrow": "Traslado aeropuerto",
+      "h1": "Traslado privado desde el aeropuerto de Mendoza",
+      "subtitle": "Bajás del avión y tu chofer ya te está esperando. Traslado directo, en tu idioma, a tu hotel o directo a la primera bodega.",
+      "breadcrumb": "Traslado aeropuerto",
+      "heroAlt": "Espejo de agua turquesa del dique de Potrerillos con los Andes nevados de fondo",
+      "intro": [
+        "El aeropuerto de Mendoza (MDZ) está a 15 minutos del centro, pero llegar a un país nuevo, buscar un remís y regatear el precio arruina la primera hora del viaje. Con el traslado privado, alguien te espera con tu nombre y te lleva directo.",
+        "Y si querés, el traslado se convierte en el arranque del viaje: en vez de ir al hotel, empezás por una bodega camino a la ciudad. El mismo chofer-guía que te recibe puede acompañarte el resto del día."
+      ],
+      "included": {
+        "eyebrow": "Qué incluye",
+        "title": "De la cinta de equipaje a tu hotel, sin fricción",
+        "items": [
+          {
+            "title": "Te esperan adentro",
+            "body": "Tu chofer está en la puerta de arribos con tu nombre."
+          },
+          {
+            "title": "Precio cerrado",
+            "body": "Sabés el costo antes de subir. Sin taxímetro ni sorpresas."
+          },
+          {
+            "title": "Bilingüe",
+            "body": "Te recibe alguien que habla tu idioma desde el minuto uno."
+          },
+          {
+            "title": "Puerta a puerta",
+            "body": "Directo a tu hotel, o a la primera bodega si querés arrancar ya."
+          }
+        ]
+      },
+      "related": {
+        "title": "Sumale un día a tu llegada"
+      },
+      "why": {
+        "title": "Por qué elegir Caro Travel"
+      },
+      "faqTitle": "Preguntas sobre el traslado",
+      "faq": [
+        {
+          "q": "¿Dónde me encuentro con el chofer?",
+          "a": "En la puerta de arribos, con un cartel con tu nombre. Seguimos tu vuelo por si se adelanta o se demora."
+        },
+        {
+          "q": "¿Y si mi vuelo llega tarde?",
+          "a": "Monitoreamos el vuelo y ajustamos la espera sin costo extra. No perdés el traslado por una demora."
+        },
+        {
+          "q": "¿Puedo ir directo a una bodega?",
+          "a": "Sí. Muchos empiezan el viaje con una bodega camino del aeropuerto a la ciudad. Lo coordinamos con vos."
+        },
+        {
+          "q": "¿Hacen también el traslado de vuelta?",
+          "a": "Sí, te llevamos de vuelta al aeropuerto con el tiempo justo. Podés dejar los dos traslados reservados de una."
+        }
+      ],
+      "ctaTitle": "Reservá tu traslado desde el aeropuerto"
+    }
+  }
+}
