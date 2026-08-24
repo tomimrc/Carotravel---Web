@@ -266,13 +266,16 @@ export function Component() {
                     tall ? 'sm:col-span-3 sm:row-span-2' : 'sm:col-span-2'
                   }`}
                 >
-                  <img
-                    src={image}
-                    alt={`${name} — ${type}, ${location}`}
-                    loading="lazy"
-                    decoding="async"
-                    className="size-full object-cover transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:scale-[1.04]"
-                  />
+                  <picture>
+                    <source srcSet={image.replace(/\.jpg$/, '.webp')} type="image/webp" />
+                    <img
+                      src={image}
+                      alt={`${name} — ${type}, ${location}`}
+                      loading="lazy"
+                      decoding="async"
+                      className="size-full object-cover transition-transform duration-700 ease-[var(--ease-out-expo)] group-hover:scale-[1.04]"
+                    />
+                  </picture>
                   <div
                     className={`absolute inset-0 bg-gradient-to-t from-canvas from-[0%] to-transparent ${
                       tall ? 'to-[50%]' : 'to-[70%]'

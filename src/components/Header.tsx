@@ -1,8 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { List, X } from '@phosphor-icons/react';
-import { useScroll, useMotionValueEvent } from 'framer-motion';
 import { useHeroReady } from '@/motion/heroReady';
 import { useLocale } from '@/hooks/useLocale';
 import { pathFor, alternatesFor, type RouteKey } from '@/data/paths';
@@ -72,15 +71,32 @@ export function Header({ routeKey }: { routeKey: RouteKey }) {
   // (only Reviews, for now) — see the `.header-on-light` comment in
   // index.css for why the text needs a colour flip there, not just here.
   const [overLight, setOverLight] = useState(false);
-  const { scrollY } = useScroll();
-  useMotionValueEvent(scrollY, 'change', (v) => {
-    setScrolled(v > 40);
-    const bone = document.querySelector('.bone-section');
-    const rect = bone?.getBoundingClientRect();
-    // The pill sits roughly between 30px and 110px from the viewport top
-    // across both its resting and scrolled states/breakpoints.
-    setOverLight(!!rect && rect.top < 110 && rect.bottom > 30);
-  });
+
+  // Lenis drives the native `window.scrollY` (see SmoothScroll), so a plain
+  // scroll listener stays in sync with it — no separate scroll-tracking
+  // runtime needed just for two threshold booleans. rAF-throttled so this
+  // never runs more than once per frame under Lenis's own high-frequency
+  // scroll events.
+  useEffect(() => {
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      setScrolled(window.scrollY > 40);
+      const bone = document.querySelector('.bone-section');
+      const rect = bone?.getBoundingClientRect();
+      // The pill sits roughly between 30px and 110px from the viewport top
+      // across both its resting and scrolled states/breakpoints.
+      setOverLight(!!rect && rect.top < 110 && rect.bottom > 30);
+    };
+    const onScroll = () => {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(update);
+    };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   // Waits on Home's two hero photos (see heroReady.ts) — "las letras y el
   // menú y el resto" appear together, once those load, not before. True on

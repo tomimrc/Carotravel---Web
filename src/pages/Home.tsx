@@ -1,7 +1,9 @@
 import { useRef, type MouseEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { motion, useScroll, useTransform, useReducedMotion } from 'framer-motion';
+import { useGSAP } from '@gsap/react';
+import { gsap } from '@/motion/gsap';
+import { useReducedMotion } from '@/motion/useReducedMotion';
 import {
   ArrowRight,
   Star,
@@ -93,29 +95,67 @@ export function Component() {
   // Storytelling motion — it literally traces the route we design for you, the
   // difference between a transfer (A to B) and a planned trip (why this order).
   const posRef = useRef<HTMLElement>(null);
-  const { scrollYProgress: posProg } = useScroll({
-    target: posRef,
-    offset: ['start 75%', 'center 55%'],
-  });
-  const railGrow = useTransform(posProg, [0, 1], [0, 1]);
+  const railRef = useRef<HTMLDivElement>(null);
 
   // Positioning photo panel: a slower, wider scroll range than the rail so the
   // image keeps drifting through the whole section instead of settling early.
+  // `posImgRef` is the scroll-trigger target (the visible card); `posImgInnerRef`
+  // is the oversized layer that actually translates within it.
   const posImgRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress: posImgProg } = useScroll({
-    target: posImgRef,
-    offset: ['start end', 'end start'],
-  });
-  const posImgY = useTransform(posImgProg, [0, 1], ['-8%', '8%']);
+  const posImgInnerRef = useRef<HTMLDivElement>(null);
 
   // Concierge: the background footage drifts against the copy for a layered,
-  // filmic parallax on the page's strongest conversion moment.
+  // filmic parallax on the page's strongest conversion moment. Same
+  // trigger/inner split as the positioning photo above.
   const conRef = useRef<HTMLElement>(null);
-  const { scrollYProgress: conProg } = useScroll({
-    target: conRef,
-    offset: ['start end', 'end start'],
-  });
-  const conY = useTransform(conProg, [0, 1], ['-9%', '9%']);
+  const conInnerRef = useRef<HTMLDivElement>(null);
+
+  // All three scroll-scrubbed parallax layers on this page, driven by GSAP
+  // ScrollTrigger (already the site's global scroll-animation runtime via
+  // Lenis, see SmoothScroll) instead of a second, independent framer-motion
+  // scroll-tracking system running alongside it.
+  useGSAP(
+    () => {
+      if (reduce) return;
+
+      if (railRef.current) {
+        gsap.fromTo(
+          railRef.current,
+          { scaleY: 0 },
+          {
+            scaleY: 1,
+            ease: 'none',
+            scrollTrigger: { trigger: posRef.current, start: 'top 75%', end: 'center 55%', scrub: true },
+          },
+        );
+      }
+
+      if (posImgInnerRef.current) {
+        gsap.fromTo(
+          posImgInnerRef.current,
+          { yPercent: -8 },
+          {
+            yPercent: 8,
+            ease: 'none',
+            scrollTrigger: { trigger: posImgRef.current, start: 'top bottom', end: 'bottom top', scrub: true },
+          },
+        );
+      }
+
+      if (conInnerRef.current) {
+        gsap.fromTo(
+          conInnerRef.current,
+          { yPercent: -9 },
+          {
+            yPercent: 9,
+            ease: 'none',
+            scrollTrigger: { trigger: conRef.current, start: 'top bottom', end: 'bottom top', scrub: true },
+          },
+        );
+      }
+    },
+    { dependencies: [reduce] },
+  );
 
   return (
     <>
@@ -263,8 +303,8 @@ export function Component() {
                   as the route line regardless of column count, so it still works
                   now that the pillars sit in a narrower stack beside the photo. */}
               <div className="absolute bottom-0 left-[6px] top-0 w-px bg-line" aria-hidden="true" />
-              <motion.div
-                style={reduce ? undefined : { scaleY: railGrow }}
+              <div
+                ref={railRef}
                 className="absolute bottom-0 left-[6px] top-0 w-px origin-top bg-ember"
                 aria-hidden="true"
               />
@@ -298,10 +338,7 @@ export function Component() {
               ref={posImgRef}
               className="relative aspect-[4/5] overflow-hidden rounded-[var(--radius-card)] border border-line lg:aspect-[3/4]"
             >
-              <motion.div
-                style={reduce ? undefined : { y: posImgY }}
-                className="absolute inset-x-0 -top-[10%] h-[120%]"
-              >
+              <div ref={posImgInnerRef} className="absolute inset-x-0 -top-[10%] h-[120%]">
                 {/* highMountain_mobile.mp4 was drone footage — fast, sweeping pans
                     that read as jittery once cropped into a static card instead of
                     a full-bleed hero. fullDayWine_mobile.mp4 is a steadier,
@@ -313,7 +350,7 @@ export function Component() {
                   kenburns
                   className="size-full"
                 />
-              </motion.div>
+              </div>
               <div
                 className="absolute inset-0 bg-gradient-to-t from-canvas/60 via-transparent to-transparent"
                 aria-hidden="true"
@@ -420,16 +457,13 @@ export function Component() {
             was smearing the copy here. Keeping the clip on a background-only
             wrapper leaves the text's timeline anchored to the viewport. */}
         <div className="absolute inset-0 -z-20 overflow-hidden" aria-hidden="true">
-          <motion.div
-            style={reduce ? undefined : { y: conY }}
-            className="absolute inset-x-0 -top-[12%] h-[124%]"
-          >
+          <div ref={conInnerRef} className="absolute inset-x-0 -top-[12%] h-[124%]">
             <AmbientVideo
               poster="/img/bespoke.jpg"
               mp4="/video/bespoke.mp4"
               className="size-full"
             />
-          </motion.div>
+          </div>
         </div>
         {/* Flat 60% dark tint on the background only — the text itself gets no
             background of its own, per request. Bumped from 50% because the

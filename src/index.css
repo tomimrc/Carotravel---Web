@@ -136,7 +136,15 @@
     font-synthesis-weight: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
+    /* No overflow-x here (html already guards it above): setting overflow-x
+       on BOTH html and body stops body's overflow from propagating to the
+       viewport (propagation only happens when the root's own overflow is the
+       default `visible`), which turns body into its own independent scroll
+       container. Since body's content never actually overflows its own box
+       (the real page scrolls on html), any `animation-timeline: view()`
+       element whose nearest scroll-container ancestor resolves to body gets
+       a frozen/bogus timeline instead of tracking real scroll — this is what
+       was leaving the FAQ/closing-CTA reveals stuck mid-blur. */
   }
 
   /* Display type: Bricolage, tight but never touching (floor -0.02em) */

@@ -43,9 +43,15 @@ function formatRemaining(ms: number): string {
 export function PromoTicker() {
   const { t } = useTranslation();
   const [deadline] = useState(nextDeadline);
-  const [remaining, setRemaining] = useState(() => deadline - Date.now());
+  // Computed only on the client, after mount — `nextDeadline()`/`Date.now()`
+  // run once at SSG build time and again at hydration, potentially far apart
+  // for a cached static page; seeding this from `useState` initializer would
+  // hydrate with mismatched text. `null` renders nothing for one frame
+  // instead of a wrong number.
+  const [remaining, setRemaining] = useState<number | null>(null);
 
   useEffect(() => {
+    setRemaining(deadline - Date.now());
     const id = window.setInterval(() => setRemaining(deadline - Date.now()), 1000);
     return () => window.clearInterval(id);
   }, [deadline]);
@@ -90,7 +96,7 @@ export function PromoTicker() {
       >
         <Timer weight="bold" className="size-3.5 text-ember" aria-hidden="true" />
         <span className="hidden text-ink-muted sm:inline">{t('ticker.endsIn')}</span>
-        <span className="tabular-nums text-ember">{formatRemaining(remaining)}</span>
+        <span className="tabular-nums text-ember">{remaining === null ? '' : formatRemaining(remaining)}</span>
         <span className="hidden md:inline">{t('ticker.cta')}</span>
       </a>
     </div>

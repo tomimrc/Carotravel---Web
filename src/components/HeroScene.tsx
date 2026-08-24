@@ -83,7 +83,7 @@ export function HeroScene({
     // Failsafe: onLoad/onError should always fire, but if a request somehow
     // stalls without either, the hero (headline, CTA, everything) must not
     // stay permanently blank — reveal anyway after a few seconds.
-    const failsafe = window.setTimeout(() => setImagesReady(true), 4000);
+    const failsafe = window.setTimeout(() => setImagesReady(true), 1200);
     return () => window.clearTimeout(failsafe);
   }, []);
 
@@ -93,10 +93,25 @@ export function HeroScene({
       const q = gsap.utils.selector(sceneRef);
 
       // Held hidden the instant this effect can run (client-only — the
-      // prerendered/no-JS HTML stays fully visible), regardless of whether
-      // the photos have loaded yet, so there's never a frame of text sitting
-      // over an empty/half-loaded scene.
-      gsap.set([q('.hero-eyebrow'), q('.hero-title'), q('.hero-content-front')], { autoAlpha: 0 });
+      // prerendered/no-JS HTML stays fully visible until here), then
+      // revealed on its own short timeline right below — independent of
+      // whether the photos have finished loading. The title is the page's
+      // LCP candidate: gating it behind a network-bound image fetch (as this
+      // used to) can push LCP out by seconds on a slow connection. Plain
+      // `opacity` (not `autoAlpha`, which also sets `visibility:hidden`)
+      // keeps the element paint-eligible throughout the hide/reveal.
+      gsap.set([q('.hero-eyebrow'), q('.hero-title'), q('.hero-content-front')], { opacity: 0 });
+
+      gsap
+        .timeline({ defaults: { ease: EASE.premium } })
+        .to(q('.hero-eyebrow'), { opacity: 1, duration: DURATION.slow }, 0.15)
+        .fromTo(
+          q('.hero-title'),
+          { y: '60%', opacity: 0 },
+          { y: '0%', opacity: 1, duration: DURATION.cinematic, ease: EASE.premium },
+          0.15,
+        )
+        .to(q('.hero-content-front'), { opacity: 1, duration: DURATION.slow }, 0.25);
 
       // Background parallax: vitap1 scrolls slower than the page (a positive
       // yPercent nudge that partially cancels the section's own upward
@@ -120,24 +135,27 @@ export function HeroScene({
         ease: 'none',
         scrollTrigger: { trigger: sceneRef.current, start: 'top top', end: 'bottom top', scrub: true },
       });
+    },
+    // Runs once on mount, not re-keyed to `imagesReady` — the text/parallax
+    // setup above must not replay every time that flips (it used to live in
+    // the same effect as the photo zoom-in below, so it re-ran and re-hid
+    // already-visible text the moment images finished loading).
+    { scope: sceneRef, dependencies: [reduced] },
+  );
 
-      if (!imagesReady) return;
+  // Photo zoom-in — its own effect, separate from the text reveal above, so
+  // it can wait for both images to actually be decoded (or the short
+  // failsafe) without holding up the LCP text. Animating a scale transform
+  // on an image that isn't painted yet has nothing to show anyway.
+  useGSAP(
+    () => {
+      if (reduced || !sceneRef.current || !imagesReady) return;
+      const q = gsap.utils.selector(sceneRef);
 
-      const tl = gsap.timeline({ defaults: { ease: EASE.premium } });
-
-      tl.fromTo(q('.hero-back'), { scale: 1.08 }, { scale: 1, duration: DURATION.cinematic }, 0)
-        .fromTo(q('.hero-front'), { scale: 1.05 }, { scale: 1, duration: DURATION.cinematic }, 0)
-        .to(q('.hero-eyebrow'), { autoAlpha: 1, duration: DURATION.slow }, 0.3)
-        // The title's own slide-in — bottom to top, more travel than the
-        // rest of the block's simple fade, so it reads as the hero's one
-        // deliberate entrance move rather than everything just appearing.
-        .fromTo(
-          q('.hero-title'),
-          { y: '60%', autoAlpha: 0 },
-          { y: '0%', autoAlpha: 1, duration: DURATION.cinematic, ease: EASE.premium },
-          0.3,
-        )
-        .to(q('.hero-content-front'), { autoAlpha: 1, duration: DURATION.slow }, 0.4);
+      gsap
+        .timeline({ defaults: { ease: EASE.premium } })
+        .fromTo(q('.hero-back'), { scale: 1.08 }, { scale: 1, duration: DURATION.cinematic }, 0)
+        .fromTo(q('.hero-front'), { scale: 1.05 }, { scale: 1, duration: DURATION.cinematic }, 0);
     },
     { scope: sceneRef, dependencies: [reduced, imagesReady] },
   );
@@ -252,7 +270,7 @@ export function HeroScene({
             FAB already covers that action) and the long description dropped
             since there's no room left once the block sits this low. Desktop
             is unchanged: top-[54%], full copy, both CTAs. */}
-        <div className="hero-content-front absolute inset-x-0 bottom-[6%] left-1/2 top-auto z-[4] w-[min(78%,64rem)] -translate-x-1/2 text-center md:inset-x-auto md:bottom-auto md:top-[54%]">
+        <div className="hero-content-front absolute bottom-[6%] left-1/2 top-auto z-[4] w-[min(78%,64rem)] -translate-x-1/2 text-center md:bottom-auto md:top-[54%]">
           {/* Brighter (text-ink, not text-ink-soft) and tighter (smaller
               gaps, snug leading) — this block sits over variable, often busy
               photography, so it needs more contrast and less visual sprawl

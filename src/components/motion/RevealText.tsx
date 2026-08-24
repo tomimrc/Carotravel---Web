@@ -1,6 +1,7 @@
 import { useRef, type ElementType, type ReactNode } from 'react';
 import { useGSAP } from '@gsap/react';
-import { gsap, SplitText } from '@/motion/gsap';
+import { gsap } from '@/motion/gsap';
+import { SplitText } from '@/motion/gsapSplitText';
 import { DURATION, EASE } from '@/motion/motion.config';
 import { useReducedMotion } from '@/motion/useReducedMotion';
 
