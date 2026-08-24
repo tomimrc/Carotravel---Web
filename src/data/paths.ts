@@ -13,6 +13,7 @@ export type RouteKey =
   | 'experiences'
   | 'concierge'
   | 'contact'
+  | 'careers'
   | 'wineTours'
   | 'privateDriver'
   | 'airportTransfer';
@@ -22,6 +23,11 @@ const SEGMENTS: Record<RouteKey, Record<Locale, string>> = {
   experiences: { es: 'experiencias', en: 'experiences', pt: 'experiencias' },
   concierge: { es: 'travel-concierge', en: 'travel-concierge', pt: 'travel-concierge' },
   contact: { es: 'contacto', en: 'contact', pt: 'contato' },
+  careers: {
+    es: 'trabaja-con-nosotros',
+    en: 'work-with-us',
+    pt: 'trabalhe-conosco',
+  },
   // Keyword landing pages — each targets one high-intent query per market.
   wineTours: {
     es: 'tours-de-bodegas-mendoza',

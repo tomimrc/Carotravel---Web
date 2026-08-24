@@ -11,6 +11,7 @@ const PAGES: Record<Exclude<RouteKey, 'experiences'>, () => Promise<unknown>> = 
   home: () => import('@/pages/Home'),
   concierge: () => import('@/pages/Concierge'),
   contact: () => import('@/pages/Contact'),
+  careers: () => import('@/pages/Careers'),
   // The three keyword landings share one data-driven component; it reads which
   // landing to render from the URL (see pages/Landing.tsx).
   wineTours: () => import('@/pages/Landing'),
@@ -24,6 +25,7 @@ const LIVE_KEYS: Exclude<RouteKey, 'experiences'>[] = [
   'home',
   'concierge',
   'contact',
+  'careers',
   'wineTours',
   'privateDriver',
   'airportTransfer',

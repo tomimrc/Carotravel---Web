@@ -5,6 +5,7 @@ import { Footer } from '@/components/Footer';
 import { PromoTicker } from '@/components/PromoTicker';
 import { WhatsAppFloat } from '@/components/WhatsApp';
 import { SmoothScroll } from '@/components/SmoothScroll';
+import { ScrollToTop } from '@/components/ScrollToTop';
 import { routeKeyFromPath } from '@/data/paths';
 import '@/i18n';
 
@@ -16,6 +17,7 @@ export function Component() {
   return (
     <div className="flex min-h-dvh flex-col">
       <SmoothScroll />
+      <ScrollToTop />
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-ember focus:px-4 focus:py-2 focus:text-canvas"

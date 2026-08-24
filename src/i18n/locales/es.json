@@ -11,6 +11,10 @@
     "contact": {
       "title": "Contacto | Caro Travel Mendoza",
       "description": "Escribinos por WhatsApp y armamos tu viaje a Mendoza. Respuesta el mismo día."
+    },
+    "careers": {
+      "title": "Trabajá con Nosotros | Caro Travel Mendoza",
+      "description": "Sumate al equipo de Caro Travel en Mendoza. Contanos tu experiencia y qué rol te interesa."
     }
   },
   "nav": {
@@ -319,6 +323,34 @@
       "privacy": "Usamos tus datos solo para responderte. No los compartimos con nadie."
     }
   },
+  "careers": {
+    "eyebrow": "Trabajá con nosotros",
+    "title": "Sumate al equipo de Caro Travel",
+    "subtitle": "Buscamos gente que ame Mendoza tanto como nosotros: choferes-guía, ventas y operaciones. Contanos tu experiencia y te respondemos por WhatsApp.",
+    "formEyebrow": "Postulate",
+    "form": {
+      "name": "Nombre",
+      "email": "Email",
+      "phone": "Teléfono",
+      "role": "Rol que te interesa",
+      "roleAny": "No estoy seguro / otro",
+      "roles": {
+        "driverGuide": "Chofer-guía",
+        "salesConcierge": "Ventas y atención al cliente",
+        "operations": "Operaciones",
+        "other": "Otro"
+      },
+      "message": "Contanos tu experiencia",
+      "messagePlaceholder": "Trabajé como guía de turismo en Mendoza por 3 años, hablo inglés y portugués...",
+      "submit": "Enviar postulación por WhatsApp",
+      "required": "Este campo es obligatorio",
+      "invalidEmail": "Revisá el email",
+      "optional": "(opcional)",
+      "waIntro": "¡Hola Caro Travel! Quiero postularme para trabajar con ustedes:",
+      "whatsappOpened": "Te abrimos WhatsApp con tu postulación ya escrita — solo tenés que enviarla. Si no se abrió, escribinos a",
+      "privacy": "Usamos tus datos solo para responderte. No los compartimos con nadie."
+    }
+  },
   "whatsapp": {
     "generic": "Hola Caro Travel, quería consultar por un viaje a Mendoza.",
     "experience": "Hola Caro Travel, me interesa la experiencia \"{{name}}\". ¿Me pasan disponibilidad y precio?",
@@ -331,6 +363,7 @@
     "explore": "Explorar",
     "company": "Empresa",
     "contact": "Contacto",
+    "careersLink": "¿Querés trabajar con nosotros?",
     "rights": "Todos los derechos reservados.",
     "langLabel": "Idioma",
     "services": {

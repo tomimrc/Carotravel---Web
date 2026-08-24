@@ -11,6 +11,10 @@
     "contact": {
       "title": "Contato | Caro Travel Mendoza",
       "description": "Fale com a gente no WhatsApp e montamos sua viagem a Mendoza. Resposta no mesmo dia."
+    },
+    "careers": {
+      "title": "Trabalhe Conosco | Caro Travel Mendoza",
+      "description": "Junte-se à equipe da Caro Travel em Mendoza. Conte sua experiência e qual função te interessa."
     }
   },
   "nav": {
@@ -319,6 +323,34 @@
       "privacy": "Usamos seus dados apenas para responder. Nunca os compartilhamos."
     }
   },
+  "careers": {
+    "eyebrow": "Trabalhe conosco",
+    "title": "Junte-se à equipe da Caro Travel",
+    "subtitle": "Buscamos gente que ama Mendoza tanto quanto a gente: motoristas-guia, vendas e operações. Conte sua experiência e respondemos no WhatsApp.",
+    "formEyebrow": "Candidate-se",
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "phone": "Telefone",
+      "role": "Função que te interessa",
+      "roleAny": "Não tenho certeza / outra",
+      "roles": {
+        "driverGuide": "Motorista-guia",
+        "salesConcierge": "Vendas e atendimento",
+        "operations": "Operações",
+        "other": "Outra"
+      },
+      "message": "Conte sua experiência",
+      "messagePlaceholder": "Trabalhei como guia turístico em Mendoza por 3 anos, falo inglês e espanhol...",
+      "submit": "Enviar candidatura pelo WhatsApp",
+      "required": "Campo obrigatório",
+      "invalidEmail": "Verifique o e-mail",
+      "optional": "(opcional)",
+      "waIntro": "Olá Caro Travel! Quero me candidatar para trabalhar com vocês:",
+      "whatsappOpened": "Abrimos o WhatsApp com sua candidatura já escrita — é só enviar. Se não abriu, escreva para",
+      "privacy": "Usamos seus dados apenas para responder. Nunca os compartilhamos."
+    }
+  },
   "whatsapp": {
     "generic": "Olá Caro Travel, queria consultar sobre uma viagem a Mendoza.",
     "experience": "Olá Caro Travel, tenho interesse na experiência \"{{name}}\". Podem enviar disponibilidade e preço?",
@@ -331,6 +363,7 @@
     "explore": "Explorar",
     "company": "Empresa",
     "contact": "Contato",
+    "careersLink": "Quer trabalhar conosco?",
     "rights": "Todos os direitos reservados.",
     "langLabel": "Idioma",
     "services": {

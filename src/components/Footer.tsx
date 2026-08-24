@@ -107,7 +107,16 @@ export function Footer() {
           </div>
         </div>
 
-        <p className="mt-14 border-t border-line pt-6 text-xs text-ink-muted">
+        <p className="mt-14 border-t border-line pt-6 text-sm">
+          <Link
+            to={pathFor('careers', locale)}
+            className="text-ink-soft underline decoration-line-strong underline-offset-4 transition-colors hover:text-ember hover:decoration-ember"
+          >
+            {t('footer.careersLink')}
+          </Link>
+        </p>
+
+        <p className="mt-6 border-t border-line pt-6 text-xs text-ink-muted">
           © {new Date().getFullYear()} {SITE.name} · Mendoza, Argentina. {t('footer.rights')}
         </p>
       </div>

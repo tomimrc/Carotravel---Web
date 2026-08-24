@@ -49,11 +49,25 @@ export function ContactForm({ className }: { className?: string }) {
   const [sent, setSent] = useState(false);
   const liveRef = useRef<HTMLParagraphElement>(null);
 
+  // Holds the tab opened synchronously on click, before RHF's async
+  // validation runs. window.open() only counts as user-initiated if called
+  // with no await/promise in between it and the click — react-hook-form's
+  // handleSubmit resolves the zod schema through a promise, and that gap is
+  // enough for Safari/iOS to silently block the popup (no console error, the
+  // button just looks dead). Opening blank first and navigating it once
+  // validation resolves keeps the tab tied to the original gesture.
+  const popupRef = useRef<Window | null>(null);
+
   const {
     register,
     handleSubmit,
     formState: { errors },
   } = useForm<FormValues>({ resolver: zodResolver(schema), mode: 'onBlur' });
+
+  function onInvalid() {
+    popupRef.current?.close();
+    popupRef.current = null;
+  }
 
   function onSubmit(v: FormValues) {
     const L = (k: string) => t(`contact.form.${k}`);
@@ -78,7 +92,15 @@ export function ContactForm({ className }: { className?: string }) {
     // Opened in a new tab so the visitor keeps the site behind them — losing the
     // page to a WhatsApp redirect ends the session for anyone who was still
     // browsing, and on desktop wa.me can dead-end on the download screen.
-    window.open(whatsappUrl(lines.join('\n')), '_blank', 'noopener,noreferrer');
+    const url = whatsappUrl(lines.join('\n'));
+    if (popupRef.current) {
+      popupRef.current.location.href = url;
+    } else {
+      // Fallback for browsers where the synchronous open above failed too
+      // (e.g. popups disabled outright) — still worth trying.
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+    popupRef.current = null;
 
     setSent(true);
     liveRef.current?.focus();
@@ -97,7 +119,16 @@ export function ContactForm({ className }: { className?: string }) {
   });
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} noValidate className={cn('space-y-7', className)}>
+    <form
+      onSubmit={(e) => {
+        // Must run before await: this is the last point in the call stack
+        // still inside the trusted click event.
+        popupRef.current = window.open('', '_blank', 'noopener,noreferrer');
+        return handleSubmit(onSubmit, onInvalid)(e);
+      }}
+      noValidate
+      className={cn('space-y-7', className)}
+    >
       <div>
         <label htmlFor={`${uid}-name`} className={labelCls}>
           {t('contact.form.name')}
