@@ -95,9 +95,12 @@ export function Component() {
           style={reduce ? undefined : { y: imgY }}
           className="absolute inset-x-0 -top-[12%] -z-10 h-[124%]"
         >
+          {/* No per-landing clip exists yet (`/video/${landing.i18nKey}.mp4` was
+              a naming convention that was never fulfilled — see the SEO audit's
+              SEO-004). Poster-only until real footage lands here; do not
+              reintroduce the mp4 prop without adding the actual file. */}
           <AmbientVideo
             poster={landing.heroImage}
-            mp4={`/video/${landing.i18nKey}.mp4`}
             alt={t(`${base}.heroAlt`)}
             priority
             kenburns
