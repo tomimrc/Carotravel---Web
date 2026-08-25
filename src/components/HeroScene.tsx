@@ -210,7 +210,11 @@ export function HeroScene({
             decoding="async"
             onLoad={() => markLoaded('bg')}
             onError={() => markLoaded('bg')}
-            className="hero-back absolute left-0 top-0 z-[1] w-full [max-width:none]"
+            // Same width as hero-front below (both compensate for the
+            // scrollbar's width) so the two stay aligned — this one keeps
+            // its left-0 anchor and simply grows past the right edge; see
+            // hero-front's own comment for why the pairing must match.
+            className="hero-back absolute left-0 top-0 z-[1] w-[calc(100%_+_var(--scrollbar-width))] [max-width:none]"
           />
         </picture>
 
@@ -245,7 +249,7 @@ export function HeroScene({
             a desktop one. */}
         <div className="hero-content absolute left-1/2 top-[43.2%] z-[2] w-[min(90%,64rem)] -translate-x-1/2 -translate-y-1/2 text-center md:top-[44%] md:w-[min(78%,64rem)]">
           <p className="hero-eyebrow kicker justify-center">{eyebrow}</p>
-          <h1 className="hero-title mt-[1.2cqw] text-[clamp(4.5rem,calc(20cqw_+_1rem),8rem)] font-bold leading-[0.95] text-ink md:text-[clamp(2.5rem,9cqw,12rem)]">
+          <h1 className="hero-title mt-[1.2cqw] text-[20cqw] font-bold leading-[0.95] text-ink md:text-[clamp(2.5rem,9cqw,12rem)]">
             {heading}
           </h1>
         </div>
@@ -260,7 +264,16 @@ export function HeroScene({
             decoding="async"
             onLoad={() => markLoaded('fg')}
             onError={() => markLoaded('fg')}
-            className="hero-front pointer-events-none absolute bottom-0 right-0 z-[3] w-full [max-width:none]"
+            // right-0 alone stops at the scrollbar's track (document width),
+            // not the window's physical right edge — the negative right
+            // offset (the scrollbar's own width, 0 on touch/overlay-
+            // scrollbar devices) pushes the photo's right edge the rest of
+            // the way to the real edge. Width has to grow by that same
+            // amount (not stay w-full) or the extra offset just shifts the
+            // whole box right without widening it, pulling its LEFT edge
+            // away from hero-back's left-0 edge and visibly desyncing the
+            // two photos.
+            className="hero-front pointer-events-none absolute bottom-0 right-[calc(-1*var(--scrollbar-width))] z-[3] w-[calc(100%_+_var(--scrollbar-width))] [max-width:none]"
           />
         </picture>
 

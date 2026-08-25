@@ -145,6 +145,13 @@
     font-synthesis-weight: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
+    /* 100vw includes the vertical scrollbar's track, `100%` (of body) does
+       not — the difference is exactly the scrollbar's width (0 on touch
+       devices/overlay-scrollbar OSes, ~15-17px on Windows/Linux desktop
+       Chrome). Any right-anchored full-bleed element (the hero's foreground
+       photo) needs this to actually reach the physical edge of the window
+       instead of stopping at the scrollbar track. */
+    --scrollbar-width: calc(100vw - 100%);
     /* No `overflow-x: hidden` here (html already guards it above): setting
        overflow-x HIDDEN on BOTH html and body stops body's overflow from
        propagating to the viewport (propagation only happens when the root's
