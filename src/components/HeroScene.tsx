@@ -188,16 +188,16 @@ export function HeroScene({
         // same corner.
         //
         // Below `md`, the mobile crops have a different intrinsic ratio
-        // (750/1363 background, 750/1026 foreground) — 750/1413 keeps the
-        // foreground photo covering roughly the same share of the canvas
-        // from the bottom (~73%) as vitap2 does on desktop, so "Mendoza"
-        // grazes/occludes behind it the same way at both sizes. `min-h-dvh`
-        // is layered on top of that ratio (a floor, not a replacement) so
-        // the foreground photo's bottom edge — and the CTA block anchored
-        // to it — always reaches the actual bottom of the screen, Vita-style,
-        // instead of stopping short and exposing the next section early on
-        // short/narrow phones where the ratio alone would fall short of 100dvh.
-        className="hero-scene relative w-full min-h-dvh [aspect-ratio:750/1413] [container-type:inline-size] md:min-h-0 md:[aspect-ratio:2899/1860]"
+        // (750/1363 background, 750/1026 foreground). Same trick as
+        // desktop's 2899/1350 → 2899/1860 canvas grow: 750/1781 is taller
+        // than the foreground photo's own ratio needs, so the bottom-right
+        // anchored foreground just sits further down the (now taller) box —
+        // never translated or cropped, since it's never asked to move
+        // outside a box exactly its own size. Sized by *width* alone
+        // (aspect-ratio, no vh/dvh), same as desktop — grow the device's
+        // HEIGHT and this box does not stretch or resize at all; the page
+        // just scrolls past it like any other tall block.
+        className="hero-scene relative w-full [aspect-ratio:750/1781] [container-type:inline-size] md:[aspect-ratio:2899/1860]"
       >
         <picture>
           <source media="(min-width: 768px)" srcSet={background} />
@@ -235,16 +235,17 @@ export function HeroScene({
             the graze/occlusion; everything else has a real job and needs to
             stay legible no matter where it lands, so it lives at z-[4].
 
-            Mobile sits at top-[40%] (10 points above the screen's true
-            middle) so enough of it clears the foreground photo's opaque
+            Mobile sits at top-[43.2%] — re-tuned to hold the same absolute
+            spot each time the canvas height changed (750/1413 → 750/1875 →
+            750/1781) — so enough of it clears the foreground photo's opaque
             hillside to still read, given the mobile crop's much smaller
             transparent-sky sliver than desktop's vitap2. Sized much larger
             on mobile too (Vita-style oversized wordmark) — 9cqw reads small
             once cqw is measured against a phone-width container instead of
             a desktop one. */}
-        <div className="hero-content absolute left-1/2 top-[40%] z-[2] w-[min(90%,64rem)] -translate-x-1/2 -translate-y-1/2 text-center md:top-[44%] md:w-[min(78%,64rem)]">
+        <div className="hero-content absolute left-1/2 top-[43.2%] z-[2] w-[min(90%,64rem)] -translate-x-1/2 -translate-y-1/2 text-center md:top-[44%] md:w-[min(78%,64rem)]">
           <p className="hero-eyebrow kicker justify-center">{eyebrow}</p>
-          <h1 className="hero-title mt-[1.2cqw] text-[clamp(3.5rem,20cqw,7rem)] font-bold leading-[0.95] text-ink md:text-[clamp(2.5rem,9cqw,12rem)]">
+          <h1 className="hero-title mt-[1.2cqw] text-[clamp(4.5rem,calc(20cqw_+_1rem),8rem)] font-bold leading-[0.95] text-ink md:text-[clamp(2.5rem,9cqw,12rem)]">
             {heading}
           </h1>
         </div>

@@ -125,8 +125,17 @@
        px past the viewport edge by design and rely on an ancestor's own
        `overflow-hidden` to clip — that clipping keeps them out of the
        ancestor's scrollable area, but subpixel layout still occasionally
-       let a couple px of real horizontal scroll leak through to the page. */
+       let a couple px of real horizontal scroll leak through to the page.
+       `overflow-x: hidden` alone isn't enough on real phones: iOS Safari
+       and mobile Chrome both allow an elastic/rubber-band swipe to drag the
+       viewport horizontally past a hidden-overflow root when *anything* in
+       the document is a px wider than the viewport, ignoring the CSS clip.
+       `touch-action: pan-y` stops that swipe gesture at the input-handling
+       level instead of relying on layout being pixel-perfect — and unlike
+       `overflow-x: hidden` on body, it doesn't create a new scroll
+       container, so it can't trip the `view()` reveal-animation trap. */
     overflow-x: hidden;
+    touch-action: pan-y;
   }
 
   body {
@@ -136,15 +145,25 @@
     font-synthesis-weight: none;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
-    /* No overflow-x here (html already guards it above): setting overflow-x
-       on BOTH html and body stops body's overflow from propagating to the
-       viewport (propagation only happens when the root's own overflow is the
-       default `visible`), which turns body into its own independent scroll
-       container. Since body's content never actually overflows its own box
-       (the real page scrolls on html), any `animation-timeline: view()`
-       element whose nearest scroll-container ancestor resolves to body gets
-       a frozen/bogus timeline instead of tracking real scroll — this is what
-       was leaving the FAQ/closing-CTA reveals stuck mid-blur. */
+    /* No `overflow-x: hidden` here (html already guards it above): setting
+       overflow-x HIDDEN on BOTH html and body stops body's overflow from
+       propagating to the viewport (propagation only happens when the root's
+       own overflow is the default `visible`), which turns body into its own
+       independent scroll container. Since body's content never actually
+       overflows its own box (the real page scrolls on html), any
+       `animation-timeline: view()` element whose nearest scroll-container
+       ancestor resolves to body gets a frozen/bogus timeline instead of
+       tracking real scroll — this is what was leaving the FAQ/closing-CTA
+       reveals stuck mid-blur.
+
+       `overflow-x: clip` is different from `hidden`: it still stops
+       painting/scrolling anything past body's own edge (a second, absolute
+       backstop under html's own clip/pan-y guard, for any full-bleed piece,
+       negative margin, or desktop trackpad/mouse-wheel horizontal scroll
+       that slips past those), but per spec it does NOT turn the element into
+       a scroll container — so it's invisible to `view()`'s nearest-ancestor
+       lookup and can't cause the frozen-blur bug `hidden` would. */
+    overflow-x: clip;
   }
 
   /* Display type: Bricolage, tight but never touching (floor -0.02em) */

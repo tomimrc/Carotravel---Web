@@ -111,7 +111,11 @@ export function Header({ routeKey }: { routeKey: RouteKey }) {
     // instead — see its own comment for why).
     <header
       className={cn(
-        'fixed inset-x-0 top-9 z-40 transition-opacity duration-500 md:top-10',
+        // w-full + overflow-x-hidden is a hard clamp: inset-x-0 alone only
+        // pins the box's edges to the viewport, it doesn't stop content
+        // inside (long nav labels, the language switcher, etc.) from
+        // forcing the box itself wider than that on a narrow phone.
+        'fixed inset-x-0 top-9 z-40 w-full overflow-x-hidden transition-opacity duration-500 md:top-10',
         heroReady ? 'opacity-100' : 'pointer-events-none opacity-0',
       )}
     >
@@ -123,14 +127,16 @@ export function Header({ routeKey }: { routeKey: RouteKey }) {
           // behind it (photo or plain canvas), just softened for contrast,
           // never a flat painted colour of its own.
           scrolled
-            // mx-4 (not the base mx-auto alone) so the pill actually floats
-            // inset from the edges on phones — mx-auto only centers a box
-            // once its max-width is narrower than the viewport, which
-            // max-w-5xl never is below that breakpoint, so without this the
-            // "pill" rendered edge-to-edge (flush left/right, just with
-            // rounded corners cut into it) instead of floating.
+            // No `w-full` here: the pill's width comes from max-w-5xl alone,
+            // shrunk by the mx-4 margin on phones (mx-auto only centers a
+            // box once its max-width is narrower than the viewport). Pairing
+            // `w-full` with `mx-4` would size the box at 100% *plus* the
+            // margins, overflowing the header's overflow-x-hidden clip on
+            // the right only — the left margin stayed visible since the
+            // parent starts at x=0, so the pill looked flush-right instead
+            // of evenly inset.
             ? 'mx-4 mt-3 h-14 max-w-5xl rounded-full border border-line px-5 shadow-lg shadow-black/40 backdrop-blur-xl sm:mx-auto md:px-6'
-            : 'h-18 max-w-7xl border border-transparent px-5 backdrop-blur-md md:px-8',
+            : 'w-full h-18 max-w-7xl border border-transparent px-5 backdrop-blur-md md:px-8',
           overLight && 'header-on-light',
         )}
       >
@@ -180,8 +186,8 @@ export function Header({ routeKey }: { routeKey: RouteKey }) {
       </div>
 
       {open && (
-        <div className="border-t border-line bg-canvas lg:hidden">
-          <nav className="mx-auto max-w-7xl px-5 py-4" aria-label="Mobile">
+        <div className="w-full border-t border-line bg-canvas lg:hidden">
+          <nav className="mx-auto w-full max-w-7xl px-5 py-4" aria-label="Mobile">
             {NAV.map((item) => (
               <Link
                 key={item.key}
