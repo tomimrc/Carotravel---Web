@@ -368,8 +368,8 @@
     "langLabel": "Idioma",
     "services": {
       "title": "Servicios",
-      "privateDriver": "Chofer privado",
-      "airportTransfer": "Traslado aeropuerto"
+      "privateDriver": "Chofer privado en Mendoza",
+      "airportTransfer": "Traslado aeropuerto Mendoza"
     }
   },
   "a11y": {
@@ -463,7 +463,7 @@
     "privateDriver": {
       "meta": {
         "title": "Chofer Privado en Mendoza, Bilingüe | Caro Travel",
-        "description": "Chofer privado bilingüe en Mendoza para bodegas, montaña y ciudad. Vehículo solo para tu grupo, a tu ritmo. Sin manejar, sin preocupaciones. 5.0★ en Google."
+        "description": "Transporte y chofer privado bilingüe en Mendoza para bodegas, montaña y ciudad. Vehículo solo para tu grupo, a tu ritmo. 5.0★ en Google."
       },
       "eyebrow": "Chofer privado",
       "h1": "Chofer privado en Mendoza, a tu disposición",
@@ -471,6 +471,7 @@
       "breadcrumb": "Chofer privado",
       "heroAlt": "Camino recto hacia la cordillera nevada de los Andes, bordeado de viñedos",
       "intro": [
+        "Si buscás transporte privado en Mendoza para recorrer bodegas, alta montaña, la ciudad o moverte entre hoteles, tenés un vehículo y un chofer-guía dedicados a tu grupo. Sin recorridos compartidos ni horarios enlatados.",
         "Manejar en ruta de bodegas es la peor idea de un buen viaje: distancias largas, cartelería confusa y vino de por medio. Con un chofer privado te olvidás del volante y del estacionamiento, y ganás a alguien que sabe adónde ir.",
         "No es un remís que te deja y se va. Es un chofer-guía que te acompaña todo el día, ajusta el plan si algo cambia y te cuenta lo que estás viendo. Vehículo privado, solo para tu grupo."
       ],
@@ -505,6 +506,10 @@
       "faqTitle": "Preguntas sobre el chofer privado",
       "faq": [
         {
+          "q": "¿Qué tipo de transporte ofrecen en Mendoza?",
+          "a": "Transporte privado con chofer-guía para bodegas, alta montaña, ciudad, aeropuerto y traslados entre hoteles. El vehículo es exclusivo para tu grupo y el recorrido se adapta a tu viaje."
+        },
+        {
           "q": "¿El chofer se queda todo el día?",
           "a": "Sí. Reservás la jornada completa (o media) y el chofer-guía está a tu disposición de principio a fin."
         },
@@ -526,7 +531,7 @@
     "airportTransfer": {
       "meta": {
         "title": "Traslado del Aeropuerto de Mendoza — Privado | Caro Travel",
-        "description": "Traslado privado del aeropuerto de Mendoza (MDZ) a tu hotel o bodega. Chofer bilingüe esperándote, sin filas ni sorpresas. Precio a consultar. 5.0★."
+        "description": "Traslados privados en Mendoza desde el aeropuerto (MDZ) a tu hotel o bodega. Chofer bilingüe esperándote, sin filas ni sorpresas. 5.0★."
       },
       "eyebrow": "Traslado aeropuerto",
       "h1": "Traslado privado desde el aeropuerto de Mendoza",
@@ -534,7 +539,8 @@
       "breadcrumb": "Traslado aeropuerto",
       "heroAlt": "Espejo de agua turquesa del dique de Potrerillos con los Andes nevados de fondo",
       "intro": [
-        "El aeropuerto de Mendoza (MDZ) está a 15 minutos del centro, pero llegar a un país nuevo, buscar un remís y regatear el precio arruina la primera hora del viaje. Con el traslado privado, alguien te espera con tu nombre y te lleva directo.",
+        "Organizamos traslados en Mendoza desde y hacia el aeropuerto (MDZ), con recepción en arribos y viaje directo a tu hotel, alojamiento o bodega. El vehículo es privado y el precio se acuerda antes de subir.",
+        "El aeropuerto de Mendoza está cerca del centro, pero llegar a un lugar nuevo, buscar un remís y resolver el precio arruina la primera hora del viaje. Con el traslado privado, alguien te espera con tu nombre y te lleva directo.",
         "Y si querés, el traslado se convierte en el arranque del viaje: en vez de ir al hotel, empezás por una bodega camino a la ciudad. El mismo chofer-guía que te recibe puede acompañarte el resto del día."
       ],
       "included": {
