@@ -22,17 +22,31 @@ export function organizationSchema(locale: Locale) {
     '@type': ['TravelAgency', 'LocalBusiness'],
     '@id': `${SITE.url}/#organization`,
     name: SITE.name,
+    legalName: SITE.legalName,
     url: SITE.url,
+    logo: `${SITE.url}/icon-512.png`,
+    description: SITE.description[locale],
+    slogan: SITE.slogan[locale],
     email: SITE.email,
     telephone: `+${SITE.whatsapp}`,
     image: `${SITE.url}/og/default.jpg`,
     priceRange: '$$$',
-    sameAs: [SITE.instagram],
-    areaServed: {
-      '@type': 'AdministrativeArea',
-      name: 'Mendoza, Argentina',
-    },
+    sameAs: [SITE.instagram, SITE.reviews.profileUrl],
+    hasMap: SITE.reviews.profileUrl,
+    areaServed: SITE.areasServed.map((name) => ({
+      '@type': 'Place',
+      name,
+    })),
+    knowsAbout: SITE.knowsAbout[locale],
     availableLanguage: ['Spanish', 'English', 'Portuguese'],
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: `+${SITE.whatsapp}`,
+      email: SITE.email,
+      contactType: 'customer service',
+      availableLanguage: ['Spanish', 'English', 'Portuguese'],
+      areaServed: 'AR',
+    },
     address: {
       '@type': 'PostalAddress',
       addressLocality: SITE.city,
@@ -58,6 +72,36 @@ export function websiteSchema() {
     publisher: { '@id': `${SITE.url}/#organization` },
   };
 }
+
+/** Connects every URL to the WebSite and business entities in the same graph. */
+export function webPageSchema(opts: {
+  locale: Locale;
+  title: string;
+  description: string;
+  url: string;
+  image: string;
+}) {
+  return {
+    '@type': 'WebPage',
+    '@id': `${opts.url}#webpage`,
+    url: opts.url,
+    name: opts.title,
+    description: opts.description,
+    inLanguage: HREFLANG_BY_LOCALE[opts.locale],
+    isPartOf: { '@id': `${SITE.url}/#website` },
+    about: { '@id': `${SITE.url}/#organization` },
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      url: opts.image,
+    },
+  };
+}
+
+const HREFLANG_BY_LOCALE: Record<Locale, string> = {
+  es: 'es-AR',
+  en: 'en',
+  pt: 'pt-BR',
+};
 
 /** A single experience, typed as a bookable trip product. */
 export function tripSchema(opts: {

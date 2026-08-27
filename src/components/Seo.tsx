@@ -1,6 +1,7 @@
 import { Head } from 'vite-react-ssg';
 import { HREFLANG, SITE, type Locale } from '@/data/site';
 import { alternatesFor, type RouteKey } from '@/data/paths';
+import { webPageSchema } from '@/lib/schema';
 
 interface SeoProps {
   locale: Locale;
@@ -35,6 +36,13 @@ export function Seo({
   const canonicalPath = path ?? alternates[locale];
   const canonical = `${SITE.url}${canonicalPath}`;
   const ogImage = `${SITE.url}${image}`;
+  const pageSchema = webPageSchema({
+    locale,
+    title,
+    description,
+    url: canonical,
+    image: ogImage,
+  });
 
   return (
     <Head>
@@ -42,7 +50,20 @@ export function Seo({
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={canonical} />
-      {noindex && <meta name="robots" content="noindex,nofollow" />}
+      <meta
+        name="robots"
+        content={
+          noindex
+            ? 'noindex,nofollow'
+            : 'index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1'
+        }
+      />
+      {!noindex && (
+        <meta
+          name="googlebot"
+          content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1"
+        />
+      )}
 
       {/*
         hreflang. x-default points at Spanish because the domain is .com.ar and
@@ -63,17 +84,18 @@ export function Seo({
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
       <meta property="og:locale" content={OG_LOCALE[locale]} />
+      {(Object.keys(OG_LOCALE) as Locale[])
+        .filter((l) => l !== locale)
+        .map((l) => <meta key={l} property="og:locale:alternate" content={OG_LOCALE[l]} />)}
 
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={ogImage} />
 
-      {schema.length > 0 && (
-        <script type="application/ld+json">
-          {JSON.stringify({ '@context': 'https://schema.org', '@graph': schema })}
-        </script>
-      )}
+      <script type="application/ld+json">
+        {JSON.stringify({ '@context': 'https://schema.org', '@graph': [pageSchema, ...schema] })}
+      </script>
     </Head>
   );
 }

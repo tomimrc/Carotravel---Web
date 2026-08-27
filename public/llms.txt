@@ -1,0 +1,41 @@
+# Caro Travel
+
+> Caro Travel is a destination management company (DMC) in Mendoza, Argentina. It designs complete private trips rather than selling only transportation or a single winery tour. Services include custom itineraries, winery and restaurant coordination, airport transfers, and a private bilingual driver-guide. Service is available in Spanish, English, and Portuguese.
+
+## Canonical website
+
+- [Caro Travel](https://carotravel.com.ar/): Spanish homepage and primary source for the business.
+
+## Spanish
+
+- [Travel concierge en Mendoza](https://carotravel.com.ar/travel-concierge): Complete trip planning and the current experience catalogue.
+- [Tours de bodegas en Mendoza](https://carotravel.com.ar/tours-de-bodegas-mendoza): Private wine-country experiences and practical answers.
+- [Chofer privado en Mendoza](https://carotravel.com.ar/chofer-privado-mendoza): Private bilingual driver-guide service.
+- [Traslado al aeropuerto de Mendoza](https://carotravel.com.ar/traslado-aeropuerto-mendoza): Private airport transfer information.
+- [Contacto](https://carotravel.com.ar/contacto): Verified contact channels.
+
+## English
+
+- [Mendoza travel concierge](https://carotravel.com.ar/en/travel-concierge): Complete private-trip planning and experiences.
+- [Mendoza wine tours](https://carotravel.com.ar/en/wine-tours-mendoza): Private wine-country planning and FAQs.
+- [Private driver in Mendoza](https://carotravel.com.ar/en/private-driver-mendoza): Bilingual private driver-guide service.
+- [Mendoza airport transfer](https://carotravel.com.ar/en/airport-transfer-mendoza): Private airport transfer information.
+
+## Português
+
+- [Travel concierge em Mendoza](https://carotravel.com.ar/pt/travel-concierge): Planejamento completo da viagem e experiências.
+- [Tour de vinícolas em Mendoza](https://carotravel.com.ar/pt/tour-de-vinicolas-mendoza): Experiências privativas e perguntas frequentes.
+- [Motorista privativo em Mendoza](https://carotravel.com.ar/pt/motorista-privativo-mendoza): Serviço de motorista-guia bilíngue.
+- [Traslado do aeroporto de Mendoza](https://carotravel.com.ar/pt/traslado-aeroporto-mendoza): Informações sobre traslado privativo.
+
+## Verified business facts
+
+- Location and service area: Mendoza, Argentina, including Luján de Cuyo, Maipú, Valle de Uco, and Andes routes.
+- Travel format: private groups; no shared-bus tours.
+- Languages: Spanish, English, and Portuguese.
+- Phone and WhatsApp: +54 9 261 598-0590.
+- Email: carotravel2025@gmail.com.
+- Instagram: [@carotravel2024](https://instagram.com/carotravel2024).
+- Google Business Profile: [Caro Travel Transporte Mendoza](https://www.google.com/maps/place/Caro+Travel+Transporte+Mendoza/@-33.3242204,-68.9954294,15z/data=!4m10!1m2!2m1!1scaro+travel+transporte+mendoza!3m6!1s0x802d85c5c20f68a7:0x700fbc8a2bb22d7c!8m2!3d-33.3242204!4d-68.976375!15sCh5jYXJsb3RyYXZlbCB0cmFuc3BvcnRlIG1lbmRvemFaICIeY2FybG90cmF2ZWwgdHJhbnNwb3J0ZSBtZW5kb3phkgEXc2lnaHRzZWVpbmdfdG91cl9hZ2VuY3maAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMnMxVGxwcVZuVlhhMnhSVjBWV1ptSkhUWGhWUmsxM1V6SnpNbHBXUlJBQuABAPoBBAgAEDk!16s%2Fg%2F11mdvs1w8p).
+
+This file is a concise navigation aid. The linked HTML pages are the authoritative sources and contain localized content, canonical URLs, hreflang annotations, and structured data.

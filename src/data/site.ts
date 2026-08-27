@@ -15,6 +15,28 @@ export const SITE = {
   city: 'Mendoza',
   region: 'Mendoza',
   country: 'AR',
+  description: {
+    es: 'DMC en Mendoza que diseña viajes privados completos con itinerario, bodegas, gastronomía, traslados y chofer-guía bilingüe.',
+    en: 'Mendoza DMC designing complete private trips with itineraries, wineries, dining, transfers and a bilingual driver-guide.',
+    pt: 'DMC em Mendoza que planeja viagens privadas completas com roteiro, vinícolas, gastronomia, traslados e motorista-guia bilíngue.',
+  },
+  slogan: {
+    es: 'La mayoría te lleva. Nosotros te lo armamos.',
+    en: 'Most companies drive you there. We design the whole trip.',
+    pt: 'A maioria leva você. Nós planejamos a viagem inteira.',
+  },
+  areasServed: [
+    'Mendoza, Argentina',
+    'Luján de Cuyo, Mendoza, Argentina',
+    'Valle de Uco, Mendoza, Argentina',
+    'Maipú, Mendoza, Argentina',
+    'Cordillera de los Andes, Mendoza, Argentina',
+  ],
+  knowsAbout: {
+    es: ['viajes privados en Mendoza', 'tours de bodegas', 'Valle de Uco', 'chofer privado', 'traslados al aeropuerto', 'itinerarios a medida'],
+    en: ['private travel in Mendoza', 'Mendoza wine tours', 'Uco Valley', 'private drivers', 'airport transfers', 'custom itineraries'],
+    pt: ['viagens privadas em Mendoza', 'tours de vinícolas', 'Vale do Uco', 'motorista privativo', 'traslados do aeroporto', 'roteiros personalizados'],
+  },
 
   // Verified
   whatsapp: '5492615980590',

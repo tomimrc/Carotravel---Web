@@ -1,4 +1,37 @@
 User-agent: *
 Allow: /
 
+# Search and answer-engine crawlers are listed explicitly so an upstream WAF
+# policy can mirror this file without ambiguity. These rules grant crawl
+# permission; they do not guarantee indexing, citation or model training.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
 Sitemap: https://carotravel.com.ar/sitemap.xml
