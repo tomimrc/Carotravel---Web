@@ -1,4 +1,22 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/experiencias",
+      "destination": "/travel-concierge",
+      "permanent": true
+    },
+    {
+      "source": "/en/experiences",
+      "destination": "/en/travel-concierge",
+      "permanent": true
+    },
+    {
+      "source": "/pt/experiencias",
+      "destination": "/pt/travel-concierge",
+      "permanent": true
+    }
+  ]
 }
