@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Header } from '@/components/Header';
@@ -7,12 +8,15 @@ import { WhatsAppFloat } from '@/components/WhatsApp';
 import { SmoothScroll } from '@/components/SmoothScroll';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { routeKeyFromPath } from '@/data/paths';
+import { trackContactClicks } from '@/lib/analytics';
 import '@/i18n';
 
 export function Component() {
   const { pathname } = useLocation();
   const { t } = useTranslation();
   const routeKey = routeKeyFromPath(pathname);
+
+  useEffect(() => trackContactClicks(), []);
 
   return (
     <div className="flex min-h-dvh flex-col">

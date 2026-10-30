@@ -6,6 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { ArrowUpRight } from '@phosphor-icons/react';
 import { Button } from '@/components/ui/button';
 import { SITE, whatsappUrl } from '@/data/site';
+import { track } from '@/lib/analytics';
 import { cn } from '@/lib/utils';
 
 /**
@@ -75,6 +76,7 @@ export function CareersForm({ className }: { className?: string }) {
     }
     popupRef.current = null;
 
+    track('careers_application', { role: v.role || 'any' });
     setSent(true);
     liveRef.current?.focus();
   }
