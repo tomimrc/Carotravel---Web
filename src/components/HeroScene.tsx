@@ -277,14 +277,11 @@ export function HeroScene({
           />
         </picture>
 
-        {/* Mobile anchors this block to the bottom of the (now min-h-dvh)
-            screen instead of a top-% of the canvas — Vita-style: just the
-            subhead + secondary link sit right above the fold, tight and
-            quiet, with the WhatsApp primary CTA hidden (the floating WhatsApp
-            FAB already covers that action) and the long description dropped
-            since there's no room left once the block sits this low. Desktop
-            is unchanged: top-[54%], full copy, both CTAs. */}
-        <div className="hero-content-front absolute bottom-[6%] left-1/2 top-auto z-[4] w-[min(78%,64rem)] -translate-x-1/2 text-center md:bottom-auto md:top-[54%]">
+        {/* Full copy and both CTAs on every breakpoint. Mobile sits right under
+            the title so the pitch and the WhatsApp button land on the first
+            screen: most visits are on phones, and a lone "Mendoza" doesn't say
+            what the business does. */}
+        <div className="hero-content-front absolute left-1/2 top-[50%] z-[4] w-[min(88%,64rem)] -translate-x-1/2 text-center md:top-[54%] md:w-[min(78%,64rem)]">
           {/* Brighter (text-ink, not text-ink-soft) and tighter (smaller
               gaps, snug leading) — this block sits over variable, often busy
               photography, so it needs more contrast and less visual sprawl
@@ -292,10 +289,10 @@ export function HeroScene({
           <p className="text-[clamp(1rem,2.2cqw,2rem)] font-semibold leading-snug text-ink [text-shadow:0_1px_16px_oklch(0.186_0.01_52_/_0.75)]">
             {headingSub}
           </p>
-          <p className="measure mx-auto mt-[0.6cqw] hidden text-[clamp(0.95rem,1.6cqw,1.375rem)] leading-snug text-ink [text-shadow:0_1px_16px_oklch(0.186_0.01_52_/_0.75)] md:block">
+          <p className="measure mx-auto mt-[0.6cqw] text-[clamp(0.95rem,1.6cqw,1.375rem)] leading-snug text-ink [text-shadow:0_1px_3px_oklch(0.186_0.01_52_/_0.9),0_1px_16px_oklch(0.186_0.01_52_/_0.75)] md:[text-shadow:0_1px_16px_oklch(0.186_0.01_52_/_0.75)]">
             {description}
           </p>
-          <div className="mt-[1.6cqw] flex flex-col items-center justify-center gap-4 sm:flex-row">{cta}</div>
+          <div className="mt-4 flex flex-col items-center justify-center gap-4 sm:flex-row md:mt-[1.6cqw]">{cta}</div>
         </div>
       </div>
     </section>

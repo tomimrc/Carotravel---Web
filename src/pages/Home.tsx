@@ -191,10 +191,7 @@ export function Component() {
         description={t('hero.subtitle')}
         cta={
           <>
-            {/* Hidden on mobile: at the bottom-anchored, subtitle-only
-                mobile layout there's no room for two CTAs, and the floating
-                WhatsApp FAB already covers this action there. */}
-            <WhatsAppCta size="lg" className="hidden bg-white text-ember hover:bg-white/90 md:inline-flex">
+            <WhatsAppCta size="lg" className="bg-white text-ember hover:bg-white/90 max-md:h-11 max-md:px-6">
               {t('hero.ctaPrimary')}
             </WhatsAppCta>
             {/* Demoted from an outline button to a plain text link: the hero

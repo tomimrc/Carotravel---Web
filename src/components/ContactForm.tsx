@@ -9,6 +9,7 @@ import { EXPERIENCES } from '@/data/experiences';
 import { SITE, whatsappUrl } from '@/data/site';
 import { track } from '@/lib/analytics';
 import { cn } from '@/lib/utils';
+import { goToWhatsApp, openPendingTab } from '@/lib/whatsappTab';
 
 /**
  * Enquiry form.
@@ -61,14 +62,10 @@ export function ContactForm({ className }: { className?: string }) {
 
   const {
     register,
+    getValues,
     handleSubmit,
     formState: { errors },
   } = useForm<FormValues>({ resolver: zodResolver(schema), mode: 'onBlur' });
-
-  function onInvalid() {
-    popupRef.current?.close();
-    popupRef.current = null;
-  }
 
   function onSubmit(v: FormValues) {
     const L = (k: string) => t(`contact.form.${k}`);
@@ -93,17 +90,11 @@ export function ContactForm({ className }: { className?: string }) {
     // Opened in a new tab so the visitor keeps the site behind them — losing the
     // page to a WhatsApp redirect ends the session for anyone who was still
     // browsing, and on desktop wa.me can dead-end on the download screen.
-    const url = whatsappUrl(lines.join('\n'));
-    if (popupRef.current) {
-      popupRef.current.location.href = url;
-    } else {
-      // Fallback for browsers where the synchronous open above failed too
-      // (e.g. popups disabled outright) — still worth trying.
-      window.open(url, '_blank', 'noopener,noreferrer');
-    }
+    // Tracked first: goToWhatsApp may navigate this page away.
+    track('generate_lead', { form: 'contact', interest: v.interest || 'any' });
+    goToWhatsApp(popupRef.current, whatsappUrl(lines.join('\n')));
     popupRef.current = null;
 
-    track('generate_lead', { form: 'contact', interest: v.interest || 'any' });
     setSent(true);
     liveRef.current?.focus();
   }
@@ -125,8 +116,9 @@ export function ContactForm({ className }: { className?: string }) {
       onSubmit={(e) => {
         // Must run before await: this is the last point in the call stack
         // still inside the trusted click event.
-        popupRef.current = window.open('', '_blank', 'noopener,noreferrer');
-        return handleSubmit(onSubmit, onInvalid)(e);
+        // Only when the answers are valid, so a typo doesn't flash an empty tab.
+        popupRef.current = schema.safeParse(getValues()).success ? openPendingTab() : null;
+        return handleSubmit(onSubmit)(e);
       }}
       noValidate
       className={cn('space-y-7', className)}
