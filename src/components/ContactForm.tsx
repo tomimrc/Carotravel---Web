@@ -29,14 +29,16 @@ import { goToWhatsApp, openPendingTab } from '@/lib/whatsappTab';
  */
 
 const schema = z.object({
-  name: z.string().trim().min(2),
+  name: z.string().trim().min(1),
   // Optional: the reply goes to WhatsApp, so demanding an email here would add
   // friction to a field the business does not actually need to respond.
   email: z.string().trim().email().optional().or(z.literal('')),
   dates: z.string().trim().optional(),
   guests: z.string().trim().optional(),
   interest: z.string().optional(),
-  message: z.string().trim().min(10),
+  // Any text counts: the only error shown is "required", so a length minimum
+  // reads as a bug to someone who already typed something.
+  message: z.string().trim().min(1),
 });
 
 type FormValues = z.infer<typeof schema>;
@@ -118,6 +120,7 @@ export function ContactForm({ className }: { className?: string }) {
         // still inside the trusted click event.
         // Only when the answers are valid, so a typo doesn't flash an empty tab.
         popupRef.current = schema.safeParse(getValues()).success ? openPendingTab() : null;
+        setSent(false);
         return handleSubmit(onSubmit)(e);
       }}
       noValidate

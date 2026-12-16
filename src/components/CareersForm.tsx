@@ -20,11 +20,13 @@ import { goToWhatsApp, openPendingTab } from '@/lib/whatsappTab';
 const ROLE_KEYS = ['driverGuide', 'salesConcierge', 'operations', 'other'] as const;
 
 const schema = z.object({
-  name: z.string().trim().min(2),
+  name: z.string().trim().min(1),
   email: z.string().trim().email(),
   phone: z.string().trim().optional(),
   role: z.string().optional(),
-  message: z.string().trim().min(10),
+  // Any text counts: the only error shown is "required", so a length minimum
+  // reads as a bug to someone who already typed something.
+  message: z.string().trim().min(1),
 });
 
 type FormValues = z.infer<typeof schema>;
@@ -91,6 +93,7 @@ export function CareersForm({ className }: { className?: string }) {
       onSubmit={(e) => {
         // Only when the answers are valid, so a typo doesn't flash an empty tab.
         popupRef.current = schema.safeParse(getValues()).success ? openPendingTab() : null;
+        setSent(false);
         return handleSubmit(onSubmit)(e);
       }}
       noValidate
