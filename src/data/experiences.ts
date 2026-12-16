@@ -14,7 +14,7 @@ export interface Experience {
   category: ExperienceCategory;
   /** Hours, as a range. Verified against the current site where available. */
   durationHours: [number, number] | null;
-  /** Verified: private experiences seat up to 10. */
+  /** Verified: private experiences seat up to 11. */
   maxGuests: number;
   wineries: number | null;
   image: string;
@@ -42,7 +42,7 @@ export const EXPERIENCES: Experience[] = [
     i18nKey: 'fullDayWine',
     category: 'wine',
     durationHours: [8, 9],
-    maxGuests: 10,
+    maxGuests: 11,
     wineries: 3,
     image: '/img/full-day-wine.jpg',
     video: '/video/fullDayWine.mp4',
@@ -59,7 +59,7 @@ export const EXPERIENCES: Experience[] = [
     i18nKey: 'halfDayWine',
     category: 'wine',
     durationHours: [4, 5],
-    maxGuests: 10,
+    maxGuests: 11,
     wineries: 1,
     image: '/img/half-day-wine.jpg',
     video: '/video/halfDayWine.mp4',
@@ -76,7 +76,7 @@ export const EXPERIENCES: Experience[] = [
     i18nKey: 'highMountain',
     category: 'mountain',
     durationHours: [10, 12],
-    maxGuests: 10,
+    maxGuests: 11,
     wineries: null,
     image: '/img/aconcagua.jpg',
     video: '/video/highMountain.mp4',
@@ -93,7 +93,7 @@ export const EXPERIENCES: Experience[] = [
     i18nKey: 'ucoValley',
     category: 'wine',
     durationHours: [9, 10],
-    maxGuests: 10,
+    maxGuests: 11,
     wineries: 3,
     image: '/img/uco-valley.jpg',
     video: '/video/ucoValley.mp4',
@@ -109,7 +109,7 @@ export const EXPERIENCES: Experience[] = [
     i18nKey: 'lasLenas',
     category: 'mountain',
     durationHours: [12, 14],
-    maxGuests: 10,
+    maxGuests: 11,
     wineries: null,
     image: '/img/las-lenas.jpg',
     video: '/video/lasLenas.mp4',
@@ -125,7 +125,7 @@ export const EXPERIENCES: Experience[] = [
     i18nKey: 'bespoke',
     category: 'bespoke',
     durationHours: null,
-    maxGuests: 10,
+    maxGuests: 11,
     wineries: null,
     image: '/img/bespoke.jpg',
     video: '/video/bespoke.mp4',

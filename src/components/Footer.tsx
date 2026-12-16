@@ -33,7 +33,7 @@ export function Footer() {
               {t('footer.tagline')}
             </p>
             <p className="mt-4 text-sm text-ink-muted">
-              {SITE.reviews.count} · {SITE.reviews.rating.toFixed(1)}★ Google
+              +{SITE.reviews.count} · {SITE.reviews.rating.toFixed(1)}★ Google
             </p>
           </div>
 

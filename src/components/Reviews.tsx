@@ -97,7 +97,7 @@ export function Reviews() {
                 <Stars rating={5} />
               </div>
               <p className="mt-0.5 text-xs text-ink-muted">
-                {SITE.reviews.count} {t('reviews.source')}
+                +{SITE.reviews.count} {t('reviews.source')}
               </p>
             </div>
           </div>

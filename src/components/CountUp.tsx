@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { animate, useInView, useReducedMotion } from 'framer-motion';
 
 /**
- * Count-up numeral. Motivated motion: the 5.0 rating and 85-review count are the
+ * Count-up numeral. Motivated motion: the 5.0 rating and +100 review count are the
  * brand's single strongest proof point (strategy doc), so the numbers earn a
  * beat of attention as they resolve. Finite, one-shot, fires once on enter —
  * not an input-driven value, so a short state animation here is appropriate.
@@ -11,11 +11,13 @@ import { animate, useInView, useReducedMotion } from 'framer-motion';
 export function CountUp({
   value,
   decimals = 0,
+  prefix = '',
   suffix = '',
   duration = 1.6,
 }: {
   value: number;
   decimals?: number;
+  prefix?: string;
   suffix?: string;
   duration?: number;
 }) {
@@ -36,6 +38,7 @@ export function CountUp({
 
   return (
     <span ref={ref}>
+      {prefix}
       {display.toFixed(decimals)}
       {suffix}
     </span>

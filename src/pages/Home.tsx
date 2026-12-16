@@ -21,7 +21,7 @@ import { ExperienceRow } from '@/components/ExperienceRow';
 import { AmbientVideo } from '@/components/AmbientVideo';
 import { CountUp } from '@/components/CountUp';
 import { Reviews, GoogleG } from '@/components/Reviews';
-import { SedanArt, VanArt } from '@/components/Vehicles';
+import { FleetArt, SedanArt, VanArt } from '@/components/Vehicles';
 import { HeroScene } from '@/components/HeroScene';
 import { getLenis } from '@/lib/lenis';
 import { useLocale } from '@/hooks/useLocale';
@@ -174,7 +174,7 @@ export function Component() {
       {/* ───────── Hero — single responsive canvas (HeroScene) ─────────
           Five-second test: who (Caro Travel, Mendoza), what makes us different
           (the whole trip, not a transfer), how to book (WhatsApp), why trust us
-          (85 reviews at 5.0). See HeroScene's own doc for why this is an
+          (+100 reviews at 5.0). See HeroScene's own doc for why this is an
           aspect-ratio-locked box driven purely by width, not a 100svh
           section — every earlier pass at this hero broke because the text's
           position (as a % of viewport height) drifted relative to the two
@@ -510,8 +510,8 @@ export function Component() {
       </section>
 
       {/* ───────── Fleet — always a private vehicle ─────────
-          Reuses the "siempre privado" pillar copy; the two vehicle illustrations
-          make the "sedan for a couple, H1 van for up to 10" concrete. */}
+          Reuses the "siempre privado" pillar copy; the vehicle illustrations
+          make "sedan for a couple, van for up to 11, fleet beyond that" concrete. */}
       <section className="relative isolate px-5 py-24 md:py-28">
         {/* Faint watermark — a compass reads as "we plan the route", echoing the
             positioning rail above without repeating the same motif literally.
@@ -538,13 +538,17 @@ export function Component() {
           <div className="grid grid-cols-2 gap-6" data-reveal-stagger>
             {[
               { Art: SedanArt, label: 'Sedán', sub: `${t('experiences.guestsLabel')} 4 ${t('experiences.guestsUnit')}` },
-              { Art: VanArt, label: 'Hyundai H1', sub: `${t('experiences.guestsLabel')} 10 ${t('experiences.guestsUnit')}` },
-            ].map(({ Art, label, sub }) => (
+              { Art: VanArt, label: 'Van', sub: `${t('experiences.guestsLabel')} 11 ${t('experiences.guestsUnit')}` },
+              { Art: FleetArt, label: t('experiences.fleetLabel'), sub: t('experiences.fleetSub'), wide: true },
+            ].map(({ Art, label, sub, wide }) => (
               <div
                 key={label}
-                className="lift flex flex-col items-center justify-center gap-4 rounded-[var(--radius-card)] border border-line bg-surface px-4 py-10"
+                className={cn(
+                  'lift flex flex-col items-center justify-center gap-4 rounded-[var(--radius-card)] border border-line bg-surface px-4 py-10',
+                  wide && 'col-span-2',
+                )}
               >
-                <Art className="w-full max-w-[15rem] text-ember" />
+                <Art className={cn('w-full text-ember', wide ? 'max-w-[36rem]' : 'max-w-[15rem]')} />
                 <div className="text-center">
                   <p className="font-display text-lg text-ink">{label}</p>
                   <p className="text-sm text-ink-muted">{sub}</p>
@@ -556,7 +560,7 @@ export function Component() {
       </section>
 
       {/* ───────── Numbers — the proof, counted up ─────────
-          85 reviews at a flat 5.0 with none below is the brand's hardest asset.
+          +100 reviews at a flat 5.0 with none below is the brand's hardest asset.
           Full ember background — the one other full-bleed brand moment besides
           the closing CTA, so the accent gets a real "section" and the page
           isn't the same near-black canvas top to bottom. */}
@@ -585,7 +589,7 @@ export function Component() {
               data-reveal-stagger
             >
               {[
-                { node: <CountUp value={SITE.reviews.count} />, k: 'reviews' },
+                { node: <CountUp value={SITE.reviews.count} prefix="+" />, k: 'reviews' },
                 { node: '100%', k: 'private' },
                 { node: <CountUp value={3} />, k: 'languages' },
               ].map((stat) => (

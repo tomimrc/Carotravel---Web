@@ -26,7 +26,7 @@ La mayoría te lleva. Nosotros te lo armamos. Curaduría sin comisiones, siempre
 - Secundario: recorrer Experiencias / Concierge para visitantes que todavía no están listos para escribir.
 - La línea que el visitante recuerda a los 10 segundos: esto no es un tour de bodegas, es tu viaje a Mendoza resuelto de punta a punta.
 - Escalera de creencias: esto es realmente un viaje completo, no solo bodegas → es privado y curado, no un bus de turistas → hay un chofer-guía bilingüe que resuelve la logística → escribir por WhatsApp no cuesta nada y responde una persona real, no un bot.
-- Prueba en mano: 85 reseñas 5.0 en Google (Business Profile) — se muestran como copy de confianza en la página, deliberadamente fuera del schema `aggregateRating` propio para no violar las políticas de datos estructurados de Google.
+- Prueba en mano: +100 reseñas 5.0 en Google (Business Profile) — se muestran como copy de confianza en la página, deliberadamente fuera del schema `aggregateRating` propio para no violar las políticas de datos estructurados de Google.
 
 ## Brand Personality
 
@@ -40,7 +40,7 @@ Los competidores de Mendoza (Vistalba, Trout & Wine, Ampora, Peter Wine Tours, D
 
 El viaje completo, no el tour: cada pantalla refuerza que se arma el viaje entero, nunca solo el traslado a bodegas.
 
-Prueba sin inflar: la prueba social real (85 reseñas 5.0) se muestra como confianza editorial, nunca como dato estructurado inventado o exagerado.
+Prueba sin inflar: la prueba social real (+100 reseñas 5.0) se muestra como confianza editorial, nunca como dato estructurado inventado o exagerado.
 
 Fotografía y tipografía protagonistas, el motion acompaña: ningún efecto existe para lucirse a sí mismo; existe para que el paisaje y el mensaje se sientan más presentes.
 

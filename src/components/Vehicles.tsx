@@ -1,6 +1,6 @@
 /**
- * Vehicle line-art to represent the private fleet: a sedan (small groups) and a
- * Hyundai-H1-style passenger van (up to 10). Hand-drawn SVG is normally avoided,
+ * Vehicle line-art to represent the private fleet: a sedan (small groups), a
+ * passenger van (up to 11) and both together for larger groups. Hand-drawn SVG is normally avoided,
  * but the owner explicitly asked for vehicle illustrations, so these are built as
  * clean geometric side-profile line-art that inherits `currentColor`.
  */
@@ -17,9 +17,9 @@ const stroke = {
   strokeLinecap: 'round' as const,
 };
 
-export function SedanArt({ className }: ArtProps) {
+function SedanShape() {
   return (
-    <svg viewBox="0 0 262 110" className={className} role="img" aria-label="Auto privado">
+    <>
       <path
         {...stroke}
         d="M20 88 L20 74 C20 70 22 68 27 67 L64 64 L92 45 C96 41 101 39 108 39 L154 39 C162 39 168 42 173 48 L194 64 L228 67 C240 68 242 73 242 82 L242 88"
@@ -32,13 +32,13 @@ export function SedanArt({ className }: ArtProps) {
       <circle {...stroke} cx="74" cy="88" r="5" />
       <circle {...stroke} cx="196" cy="88" r="15" />
       <circle {...stroke} cx="196" cy="88" r="5" />
-    </svg>
+    </>
   );
 }
 
-export function VanArt({ className }: ArtProps) {
+function VanShape() {
   return (
-    <svg viewBox="0 0 262 122" className={className} role="img" aria-label="Van privada Hyundai H1">
+    <>
       <path
         {...stroke}
         d="M14 100 L14 56 L40 35 C43 32 47 31 52 31 L230 31 C239 31 244 35 244 44 L244 100"
@@ -56,6 +56,39 @@ export function VanArt({ className }: ArtProps) {
       <circle {...stroke} cx="64" cy="100" r="5" />
       <circle {...stroke} cx="200" cy="100" r="16" />
       <circle {...stroke} cx="200" cy="100" r="5" />
+    </>
+  );
+}
+
+export function SedanArt({ className }: ArtProps) {
+  return (
+    <svg viewBox="0 0 262 110" className={className} role="img" aria-label="Auto privado">
+      <SedanShape />
+    </svg>
+  );
+}
+
+export function VanArt({ className }: ArtProps) {
+  return (
+    <svg viewBox="0 0 262 122" className={className} role="img" aria-label="Van privada">
+      <VanShape />
+    </svg>
+  );
+}
+
+/** A convoy of the same vehicles, all standing on the van's ground line. */
+export function FleetArt({ className }: ArtProps) {
+  return (
+    <svg viewBox="0 0 786 122" className={className} role="img" aria-label="Flota de vehículos privados">
+      <g transform="translate(0 13)">
+        <SedanShape />
+      </g>
+      <g transform="translate(262 0)">
+        <VanShape />
+      </g>
+      <g transform="translate(524 0)">
+        <VanShape />
+      </g>
     </svg>
   );
 }

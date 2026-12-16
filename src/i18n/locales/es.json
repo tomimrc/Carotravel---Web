@@ -2,7 +2,7 @@
   "meta": {
     "home": {
       "title": "Caro Travel — Viajes privados a medida en Mendoza",
-      "description": "Diseñamos tu viaje completo en Mendoza: bodegas, mesas, hotel y traslados privados. Chofer-guía bilingüe. 85 reseñas, 5.0★ en Google."
+      "description": "Diseñamos tu viaje completo en Mendoza: bodegas, mesas, hotel y traslados privados. Chofer-guía bilingüe. +100 reseñas, 5.0★ en Google."
     },
     "concierge": {
       "title": "Viaje a Medida en Mendoza | Caro Travel",
@@ -36,7 +36,7 @@
     "subtitle": "Diseñamos el viaje a tu medida: Desde tu llegada al aeropuerto, hasta qué bodegas visitar. Vos solo encargate de disfrutar.",
     "ctaPrimary": "Armar mi viaje por WhatsApp",
     "ctaSecondary": "Ver experiencias",
-    "trustLine": "85 reseñas · 5.0★ en Google",
+    "trustLine": "+100 reseñas · 5.0★ en Google",
     "reassurance": "Respondemos el mismo día",
     "trustHeadline": "Excelente servicio en todos los traslados. 100% recomendable. Ella muy buena onda, predispuesta, paciente, nada negativo para decir. Lo volvería a elegir sin dudas.",
     "trustQuoteLink": "Ver en Maps"
@@ -53,7 +53,7 @@
       },
       "private": {
         "title": "Siempre privado",
-        "body": "Nunca compartís vehículo. Hasta 10 personas. El horario lo definís vos, no una lista de pasajeros."
+        "body": "Nunca compartís vehículo. Hasta 11 personas. El horario lo definís vos, no una lista de pasajeros."
       },
       "bilingual": {
         "title": "Chofer-guía bilingüe",
@@ -85,6 +85,8 @@
     "wineriesLabel": "Bodegas",
     "guestsLabel": "Hasta",
     "guestsUnit": "personas",
+    "fleetLabel": "Flota",
+    "fleetSub": "Grupos más grandes",
     "hours": "horas",
     "categories": {
       "wine": "Bodegas",
@@ -155,7 +157,7 @@
       "alt": "Copa de vino tinto sobre un barril de madera, lista para la degustación",
       "highlights": [
         "Itinerario propio",
-        "Hasta 10 personas",
+        "Hasta 11 personas",
         "Combina bodegas y montaña",
         "Se ajusta hasta que cierre"
       ]
@@ -165,7 +167,7 @@
   },
   "concierge": {
     "eyebrow": "Viaje a medida",
-    "title": "Podemos organizarte Mendoza entera",
+    "title": "Podemos organizarte todo tu viaje a Mendoza",
     "subtitle": "La mayoría de nuestros clientes arrancan pidiendo un traslado — y terminan dejándonos el viaje completo. Es más simple para vos, y sale mejor.",
     "body": "¿Mesa en ese restaurante que querés, un sábado a las 21? No es fácil conseguirla si no sos de acá. Nosotros ya tenemos esas relaciones — y las usamos por vos.",
     "body2": "Coordinamos hotel, alojamiento, reservas en bodegas, restaurantes, itinerario, chofer, aeropuerto, degustaciones y accesos VIP. Vos nos contás qué tipo de viaje querés vivir; nosotros armamos el resto.",
@@ -249,7 +251,7 @@
   },
   "trust": {
     "eyebrow": "Confianza",
-    "title": "85 personas nos calificaron con 5.0",
+    "title": "+100 personas nos calificaron con 5.0",
     "subtitle": "Sin una sola reseña por debajo de eso.",
     "googleCta": "Ver reseñas en Google",
     "stats": {
@@ -278,7 +280,7 @@
       },
       {
         "q": "¿El tour es privado o compartido?",
-        "a": "Siempre privado. Nunca vas a compartir vehículo con desconocidos. Hasta 10 personas por grupo."
+        "a": "Siempre privado. Nunca vas a compartir vehículo con desconocidos. Hasta 11 personas por vehículo; para grupos más grandes sumamos vehículos."
       },
       {
         "q": "¿Hablan inglés?",
@@ -425,7 +427,7 @@
           },
           {
             "title": "Vehículo privado",
-            "body": "Solo tu grupo, hasta 10 personas. Sin desconocidos a bordo."
+            "body": "Solo tu grupo, hasta 11 personas. Sin desconocidos a bordo."
           },
           {
             "title": "Curaduría sin comisión",
@@ -519,7 +521,7 @@
         },
         {
           "q": "¿Cuántas personas entran?",
-          "a": "Hasta 10 según el vehículo. Siempre privado: viaja solo tu grupo."
+          "a": "Hasta 11 por vehículo; para grupos más grandes sumamos vehículos. Siempre privado: viaja solo tu grupo."
         },
         {
           "q": "¿Sirve para llegar del aeropuerto?",

@@ -2,7 +2,7 @@
   "meta": {
     "home": {
       "title": "Caro Travel — Private Wine Tours & Trip Planning in Mendoza",
-      "description": "A private driver-guide and a fully planned Mendoza trip: wineries, tables, hotels, transfers. English-speaking. 85 reviews, 5.0★ on Google."
+      "description": "A private driver-guide and a fully planned Mendoza trip: wineries, tables, hotels, transfers. English-speaking. +100 reviews, 5.0★ on Google."
     },
     "concierge": {
       "title": "Mendoza Travel Concierge | Caro Travel",
@@ -36,7 +36,7 @@
     "subtitle": "More than a driver. We design the entire trip — which wineries, which table, which hotel, what time. You just arrive.",
     "ctaPrimary": "Plan my trip on WhatsApp",
     "ctaSecondary": "See experiences",
-    "trustLine": "85 reviews · 5.0★ on Google",
+    "trustLine": "+100 reviews · 5.0★ on Google",
     "reassurance": "We reply the same day — no bots",
     "trustHeadline": "Excelente servicio en todos los traslados. 100% recomendable. Ella muy buena onda, predispuesta, paciente, nada negativo para decir. Lo volvería a elegir sin dudas.",
     "trustQuoteLink": "View on Maps"
@@ -53,7 +53,7 @@
       },
       "private": {
         "title": "Always private",
-        "body": "You never share a vehicle with strangers. Up to 10 guests. Your schedule sets the day, not a passenger list."
+        "body": "You never share a vehicle with strangers. Up to 11 guests. Your schedule sets the day, not a passenger list."
       },
       "bilingual": {
         "title": "English-speaking driver-guide",
@@ -85,6 +85,8 @@
     "wineriesLabel": "Wineries",
     "guestsLabel": "Up to",
     "guestsUnit": "guests",
+    "fleetLabel": "Fleet",
+    "fleetSub": "Larger groups",
     "hours": "hours",
     "categories": {
       "wine": "Wineries",
@@ -155,7 +157,7 @@
       "alt": "A glass of red wine on a wooden barrel, ready for tasting",
       "highlights": [
         "Your own itinerary",
-        "Up to 10 guests",
+        "Up to 11 guests",
         "Combines wine and mountains",
         "Revised until it is right"
       ]
@@ -165,7 +167,7 @@
   },
   "concierge": {
     "eyebrow": "Travel Concierge",
-    "title": "We can handle all of Mendoza",
+    "title": "We can plan your whole trip to Mendoza",
     "subtitle": "Most clients start by asking for a transfer — and end up handing us the whole trip. It is simpler for you, and it turns out better.",
     "body": "A table at the restaurant you want, 9pm on a Saturday? Not easy to get if you are not from here. We already have those relationships — and we use them for you.",
     "body2": "We coordinate hotels, stays, winery reservations, restaurants, itinerary, driver, airport, tastings and VIP access. You tell us what kind of trip you want; we build the rest.",
@@ -249,7 +251,7 @@
   },
   "trust": {
     "eyebrow": "Trust",
-    "title": "85 guests rated us 5.0",
+    "title": "More than 100 guests rated us 5.0",
     "subtitle": "Not a single review below it.",
     "googleCta": "Read the Google reviews",
     "stats": {
@@ -278,7 +280,7 @@
       },
       {
         "q": "Is the tour private or shared?",
-        "a": "Always private. You will never share a vehicle with strangers. Up to 10 guests per group."
+        "a": "Always private. You will never share a vehicle with strangers. Up to 11 guests per vehicle; for larger groups we add vehicles."
       },
       {
         "q": "Do you speak English?",
@@ -425,7 +427,7 @@
           },
           {
             "title": "Private vehicle",
-            "body": "Your group only, up to 10 people. No strangers on board."
+            "body": "Your group only, up to 11 people. No strangers on board."
           },
           {
             "title": "Commission-free picks",
@@ -514,7 +516,7 @@
         },
         {
           "q": "How many people fit?",
-          "a": "Up to 10 depending on the vehicle. Always private: only your group travels."
+          "a": "Up to 11 per vehicle; for larger groups we add vehicles. Always private: only your group travels."
         },
         {
           "q": "Can it cover the airport pickup?",

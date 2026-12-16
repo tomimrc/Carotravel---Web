@@ -2,7 +2,7 @@
   "meta": {
     "home": {
       "title": "Caro Travel — Viagens privadas sob medida em Mendoza",
-      "description": "Motorista-guia privativo e a viagem inteira planejada: vinícolas, mesas, hotel e traslados. 85 avaliações, 5.0★ no Google."
+      "description": "Motorista-guia privativo e a viagem inteira planejada: vinícolas, mesas, hotel e traslados. +100 avaliações, 5.0★ no Google."
     },
     "concierge": {
       "title": "Travel Concierge em Mendoza | Caro Travel",
@@ -36,7 +36,7 @@
     "subtitle": "Não é só transporte. Desenhamos a viagem inteira: quais vinícolas, qual mesa, qual hotel, que horas. Você só chega.",
     "ctaPrimary": "Montar minha viagem no WhatsApp",
     "ctaSecondary": "Ver experiências",
-    "trustLine": "85 avaliações · 5.0★ no Google",
+    "trustLine": "+100 avaliações · 5.0★ no Google",
     "reassurance": "Respondemos no mesmo dia, sem bots",
     "trustHeadline": "Excelente servicio en todos los traslados. 100% recomendable. Ella muy buena onda, predispuesta, paciente, nada negativo para decir. Lo volvería a elegir sin dudas.",
     "trustQuoteLink": "Ver no Maps"
@@ -53,7 +53,7 @@
       },
       "private": {
         "title": "Sempre privativo",
-        "body": "Você nunca divide o veículo com desconhecidos. Até 10 pessoas. O horário é seu, não de uma lista de passageiros."
+        "body": "Você nunca divide o veículo com desconhecidos. Até 11 pessoas. O horário é seu, não de uma lista de passageiros."
       },
       "bilingual": {
         "title": "Motorista-guia bilíngue",
@@ -85,6 +85,8 @@
     "wineriesLabel": "Vinícolas",
     "guestsLabel": "Até",
     "guestsUnit": "pessoas",
+    "fleetLabel": "Frota",
+    "fleetSub": "Grupos maiores",
     "hours": "horas",
     "categories": {
       "wine": "Vinícolas",
@@ -155,7 +157,7 @@
       "alt": "Taça de vinho tinto sobre um barril de madeira, pronta para a degustação",
       "highlights": [
         "Roteiro próprio",
-        "Até 10 pessoas",
+        "Até 11 pessoas",
         "Combina vinícolas e montanha",
         "Ajustado até ficar certo"
       ]
@@ -165,7 +167,7 @@
   },
   "concierge": {
     "eyebrow": "Travel Concierge",
-    "title": "Podemos cuidar de Mendoza inteira",
+    "title": "Podemos organizar toda a sua viagem a Mendoza",
     "subtitle": "A maioria dos clientes começa pedindo um traslado — e termina deixando a viagem toda com a gente. É mais simples para você, e a viagem fica melhor.",
     "body": "Mesa naquele restaurante que você quer, às 21h de um sábado? Não é fácil conseguir se você não é daqui. Nós já temos essas relações — e usamos por você.",
     "body2": "Coordenamos hotel, hospedagem, reservas de vinícolas, restaurantes, roteiro, motorista, aeroporto, degustações e acessos VIP. Você conta que tipo de viagem quer viver; nós cuidamos do resto.",
@@ -249,7 +251,7 @@
   },
   "trust": {
     "eyebrow": "Confiança",
-    "title": "85 pessoas nos avaliaram com 5.0",
+    "title": "+100 pessoas nos avaliaram com 5.0",
     "subtitle": "Nenhuma avaliação abaixo disso.",
     "googleCta": "Ver avaliações no Google",
     "stats": {
@@ -278,7 +280,7 @@
       },
       {
         "q": "O passeio é privativo ou compartilhado?",
-        "a": "Sempre privativo. Você nunca divide o veículo com desconhecidos. Até 10 pessoas por grupo."
+        "a": "Sempre privativo. Você nunca divide o veículo com desconhecidos. Até 11 pessoas por veículo; para grupos maiores, somamos veículos."
       },
       {
         "q": "Vocês falam português?",
@@ -425,7 +427,7 @@
           },
           {
             "title": "Veículo privativo",
-            "body": "Só o seu grupo, até 10 pessoas. Sem estranhos a bordo."
+            "body": "Só o seu grupo, até 11 pessoas. Sem estranhos a bordo."
           },
           {
             "title": "Curadoria sem comissão",
@@ -514,7 +516,7 @@
         },
         {
           "q": "Quantas pessoas cabem?",
-          "a": "Até 10, conforme o veículo. Sempre privativo: só o seu grupo viaja."
+          "a": "Até 11 por veículo; para grupos maiores, somamos veículos. Sempre privativo: só o seu grupo viaja."
         },
         {
           "q": "Serve para buscar no aeroporto?",

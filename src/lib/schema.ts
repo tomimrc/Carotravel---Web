@@ -5,7 +5,7 @@ import { pathFor, type RouteKey } from '@/data/paths';
  * JSON-LD builders.
  *
  * IMPORTANT — no aggregateRating is emitted anywhere in this file, and that is
- * deliberate. The 85 reviews / 5.0 rating live on Caro Travel's Google Business
+ * deliberate. The +100 reviews / 5.0 rating live on Caro Travel's Google Business
  * Profile. Google's structured-data policy prohibits marking up reviews you
  * collected on a third-party platform as your own `aggregateRating`; doing so
  * is a common cause of manual actions against local businesses. Those stars

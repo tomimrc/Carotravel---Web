@@ -45,9 +45,9 @@ export const SITE = {
   instagram: 'https://instagram.com/carotravel2024',
   instagramHandle: '@carotravel2024',
 
-  // Verified from the current site's Google badge
+  // Owner-confirmed (Dec 2026): past 100 and growing, so it is shown as "+100"
   reviews: {
-    count: 85,
+    count: 100,
     rating: 5.0,
     source: 'Google',
     profileUrl:

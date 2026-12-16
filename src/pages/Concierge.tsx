@@ -23,7 +23,7 @@ const JOURNEY_HIDDEN = new Set(['halfDayWine', 'lasLenas']);
 
 const TRUST_STATS = [
   { node: SITE.reviews.rating.toFixed(1), k: 'rating' },
-  { node: String(SITE.reviews.count), k: 'reviews' },
+  { node: `+${SITE.reviews.count}`, k: 'reviews' },
   { node: '100%', k: 'private' },
   { node: '3', k: 'languages' },
 ] as const;
