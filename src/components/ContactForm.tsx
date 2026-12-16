@@ -36,9 +36,8 @@ const schema = z.object({
   dates: z.string().trim().optional(),
   guests: z.string().trim().optional(),
   interest: z.string().optional(),
-  // Any text counts: the only error shown is "required", so a length minimum
-  // reads as a bug to someone who already typed something.
-  message: z.string().trim().min(1),
+  // Messages are i18n keys: "required" on a half-typed message reads as a bug.
+  message: z.string().trim().min(1, 'required').min(10, 'tooShort'),
 });
 
 type FormValues = z.infer<typeof schema>;
@@ -217,7 +216,7 @@ export function ContactForm({ className }: { className?: string }) {
           {...a11y('message')}
           className={cn(field, 'mt-1.5 resize-none')}
         />
-        {err('message', 'contact.form.required')}
+        {err('message', `contact.form.${errors.message?.message}`)}
       </div>
 
       <Button type="submit" size="lg" className="gap-2">
