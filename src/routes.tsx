@@ -1,4 +1,5 @@
 import type { RouteRecord } from 'vite-react-ssg';
+import { RouteError } from '@/app/RouteError';
 import { LOCALES } from '@/data/site';
 import { pathFor, type RouteKey } from '@/data/paths';
 
@@ -45,6 +46,7 @@ export const routes: RouteRecord[] = [
   {
     path: '/',
     lazy: () => import('@/app/Layout'),
+    ErrorBoundary: RouteError,
     children,
   },
 ];
